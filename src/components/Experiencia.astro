@@ -1,0 +1,387 @@
+---
+import { getLangFromUrl, useTranslations } from '../i18n/ui';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const experienciaData = {
+    es: [
+        {
+            cargo: "Docente de Seguridad y Salud en el Trabajo",
+            empresa: "Instituto System Center",
+            ubicacion: "Barranquilla, Atlántico",
+            periodo: "Agosto 2021 – Actualidad",
+            jefe: "Lucy Villanueva Reyes",
+            telefono: "3024437375",
+            funciones: [
+                "Dictar cátedras en lo relacionado con Seguridad y Salud en el Trabajo, la normativa legal vigente, términos y definiciones, manejo de residuos sólidos, identificación de peligros y riesgos, tareas y actividades de alto riesgos, planes de emergencias."
+            ],
+            normativas: [],
+            destacado: true,
+            icon: "👨‍🏫"
+        },
+        {
+            cargo: "Auxiliar de Seguridad y Salud en el Trabajo",
+            empresa: "Aceites S.A.",
+            ubicacion: "El Retén, Magdalena",
+            periodo: "Octubre 2020 – Julio 2021",
+            jefe: "Braulio López",
+            telefono: "3103704424",
+            funciones: [
+                "Apoyo al diseño e implementación de los Sistemas integrados de Gestión (Calidad, Medio Ambiente, Seguridad y Salud en el Trabajo), de acuerdo a la normativa legal vigente nacional."
+            ],
+            normativas: [
+                "Ley 9 de 1979", "Resolución 2400 de 1979", "Ley 100 de 1993", "Decreto 776 del 2002", "Resolución 1401 del 2007", "GTC-45 del 2012", "Ley 1562 del 2012", "Decreto 1072 del 2015", "Resolución 0312 del 2019",
+                "ISO 9001 del 2015", "ISO 14001 del 2015", "ISO 45001 del 2018"
+            ],
+            destacado: false,
+            icon: "👷‍♂️"
+        },
+        {
+            cargo: "Inspector SISO de Interventoría",
+            empresa: "Consorcio Intersocial",
+            ubicacion: "Aracataca, Magdalena",
+            periodo: "Julio 2020 – Agosto 2020",
+            jefe: "Mauricio López",
+            telefono: "3122922253",
+            funciones: [
+                "Supervisar el correcto diseño e implementación de los Sistemas integrados de Gestión (Calidad, Medio Ambiente, Seguridad y Salud en el Trabajo), de acuerdo a la normativa legal vigente nacional."
+            ],
+            normativas: [
+                "Ley 9 de 1979", "Resolución 2400 de 1979", "Ley 100 de 1993", "Decreto 776 del 2002", "Resolución 1401 del 2007", "GTC-45 del 2012", "Ley 1562 del 2012", "Decreto 1072 del 2015", "Resolución 0312 del 2019",
+                "ISO 9001 del 2015", "ISO 14001 del 2015", "ISO 45001 del 2018"
+            ],
+            destacado: false,
+            icon: "🔍"
+        },
+        {
+            cargo: "Aprendiz Productivo de Sistemas Integrados",
+            empresa: "Interaseo S.A.S E.S.P.",
+            ubicacion: "Soledad, Atlántico",
+            periodo: "Julio 2019 – Diciembre 2019",
+            jefe: "Milena Rua",
+            telefono: "3156163136",
+            funciones: [
+                "Realizar inspecciones pre-operacionales (extintores, camillas de emergencias, botiquines, EPP, herramientas manuales, equipos).",
+                "Entrega de EPP.",
+                "Realizar capacitaciones, charlas de seguridad y medio ambiente de 5 minutos.",
+                "Realizar permisos de trabajos y análisis de trabajo seguro.",
+                "Acompañamiento a las investigaciones de incidentes y accidentes de trabajos.",
+                "Apoyo a la implementación del SG-SST.",
+                "Viajar por todos los municipios del atlántico supervisando cada una de los procedimientos y programas seguros por la empresa INTERASEO del Sistema Integrado de Gestión."
+            ],
+            normativas: [],
+            destacado: false,
+            icon: "🌱"
+        },
+        {
+            cargo: "Inspector SST",
+            empresa: "Díaz Santana Construcciones S.A.S.",
+            ubicacion: "Aracataca, Magdalena",
+            periodo: "Mayo 2018 – Septiembre 2018",
+            jefe: "Catalina Escorcia",
+            telefono: "3012460489",
+            funciones: [
+                "Realizar inspecciones pre-operacionales (extintores, camillas de emergencias, botiquines, EPP, herramientas manuales, equipos).",
+                "Entrega de EPP.",
+                "Realizar capacitaciones, charlas de seguridad y medio ambiente de 5 minutos.",
+                "Realizar permisos de trabajos y análisis de trabajo seguro.",
+                "Acompañamiento a las investigaciones de incidentes y accidentes de trabajos.",
+                "Apoyo a la implementación del SG-SST."
+            ],
+            normativas: [],
+            destacado: false,
+            icon: "🏗️"
+        }
+    ],
+    en: [
+        {
+            cargo: "Occupational Health and Safety Teacher",
+            empresa: "Instituto System Center",
+            ubicacion: "Barranquilla, Atlántico",
+            periodo: "August 2021 – Present",
+            jefe: "Lucy Villanueva Reyes",
+            telefono: "3024437375",
+            funciones: [
+                "Teach courses related to Occupational Health and Safety, current legal regulations, terms and definitions, solid waste management, hazard and risk identification, high-risk tasks, and emergency plans."
+            ],
+            normativas: [],
+            destacado: true,
+            icon: "👨‍🏫"
+        },
+        {
+            cargo: "Occupational Health and Safety Assistant",
+            empresa: "Aceites S.A.",
+            ubicacion: "El Retén, Magdalena",
+            periodo: "October 2020 – July 2021",
+            jefe: "Braulio López",
+            telefono: "3103704424",
+            funciones: [
+                "Support the design and implementation of Integrated Management Systems (Quality, Environment, Occupational Health and Safety), according to current national legal regulations."
+            ],
+            normativas: [
+                "Law 9 of 1979", "Resolution 2400 of 1979", "Law 100 of 1993", "Decree 776 of 2002", "Resolution 1401 of 2007", "GTC-45 of 2012", "Law 1562 of 2012", "Decree 1072 of 2015", "Resolution 0312 of 2019",
+                "ISO 9001:2015", "ISO 14001:2015", "ISO 45001:2018"
+            ],
+            destacado: false,
+            icon: "👷‍♂️"
+        },
+        {
+            cargo: "HSE Audit Inspector",
+            empresa: "Consorcio Intersocial",
+            ubicacion: "Aracataca, Magdalena",
+            periodo: "July 2020 – August 2020",
+            jefe: "Mauricio López",
+            telefono: "3122922253",
+            funciones: [
+                "Supervise the correct design and implementation of Integrated Management Systems (Quality, Environment, Occupational Health and Safety), according to current national legal regulations."
+            ],
+            normativas: [
+                "Law 9 of 1979", "Resolution 2400 of 1979", "Law 100 of 1993", "Decree 776 of 2002", "Resolution 1401 of 2007", "GTC-45 of 2012", "Law 1562 of 2012", "Decree 1072 of 2015", "Resolution 0312 of 2019",
+                "ISO 9001:2015", "ISO 14001:2015", "ISO 45001:2018"
+            ],
+            destacado: false,
+            icon: "🔍"
+        },
+        {
+            cargo: "Integrated Systems Apprentice",
+            empresa: "Interaseo S.A.S E.S.P.",
+            ubicacion: "Soledad, Atlántico",
+            periodo: "July 2019 – December 2019",
+            jefe: "Milena Rua",
+            telefono: "3156163136",
+            funciones: [
+                "Perform pre-operational inspections (fire extinguishers, emergency stretchers, first aid kits, PPE, hand tools, equipment).",
+                "Delivery of PPE.",
+                "Conduct 5-minute safety and environmental talks and training.",
+                "Create work permits and safe work analyses.",
+                "Accompany investigations of incidents and work accidents.",
+                "Support the implementation of the OHSMS.",
+                "Travel through all municipalities of Atlántico supervising each of the safe procedures and programs by INTERASEO's Integrated Management System."
+            ],
+            normativas: [],
+            destacado: false,
+            icon: "🌱"
+        },
+        {
+            cargo: "OHS Inspector",
+            empresa: "Díaz Santana Construcciones S.A.S.",
+            ubicacion: "Aracataca, Magdalena",
+            periodo: "May 2018 – September 2018",
+            jefe: "Catalina Escorcia",
+            telefono: "3012460489",
+            funciones: [
+                "Perform pre-operational inspections (fire extinguishers, emergency stretchers, first aid kits, PPE, hand tools, equipment).",
+                "Delivery of PPE.",
+                "Conduct 5-minute safety and environmental talks and training.",
+                "Create work permits and safe work analyses.",
+                "Accompany investigations of incidents and work accidents.",
+                "Support the implementation of the OHSMS."
+            ],
+            normativas: [],
+            destacado: false,
+            icon: "🏗️"
+        }
+    ]
+};
+
+const experiencia = experienciaData[lang] || experienciaData.es;
+---
+
+<section id="experiencia" class="py-24 bg-slate-50 dark:bg-slate-950 relative overflow-hidden transition-colors duration-300">
+    <!-- Fondos sutiles -->
+    <div class="absolute left-0 top-1/2 w-96 h-96 bg-cyan-500/10 dark:bg-cyan-500/5 blur-[100px] rounded-full pointer-events-none -translate-y-1/2"></div>
+    <div class="absolute right-0 top-1/2 w-96 h-96 bg-emerald-500/10 dark:bg-emerald-500/5 blur-[100px] rounded-full pointer-events-none -translate-y-1/2"></div>
+
+    <div class="mx-auto max-w-[90rem] px-4 sm:px-6 lg:px-8 relative z-10">
+
+        <div class="text-center mb-12 reveal">
+            <div class="section-badge mx-auto w-fit bg-cyan-100 dark:bg-cyan-500/10 border-cyan-200 dark:border-cyan-500/20 text-cyan-700 dark:text-cyan-400">
+                <svg class="h-3 w-3" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"/></svg>
+                {t('nav.trayectoria')}
+            </div>
+            <h2 class="section-title text-slate-900 dark:text-white">
+                {t('exp.title')} <span>{t('exp.title.highlight')}</span>
+            </h2>
+            <p class="mt-4 text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
+                {t('exp.subtitle')}
+            </p>
+        </div>
+
+        <!-- Contenedor Timeline Alternado -->
+        <div class="relative group mt-8 hidden md:block w-full">
+            <div 
+                id="exp-container"
+                class="flex gap-4 overflow-x-auto px-12 py-12 scroll-smooth hide-scrollbar relative z-10 w-full"
+                style="scrollbar-width: none; -ms-overflow-style: none; height: 750px;"
+            >
+                <!-- Línea central horizontal -->
+                <div class="absolute top-1/2 left-0 w-[3500px] h-0.5 bg-gradient-to-r from-cyan-400/80 via-emerald-400/50 to-transparent dark:from-cyan-500/80 dark:via-emerald-500/50 -translate-y-1/2 z-0 pointer-events-none"></div>
+
+                {experiencia.map((exp, i) => (
+                    <div class="shrink-0 w-[500px] xl:w-[550px] h-full relative group/item">
+                        
+                        <!-- Nodo de la línea de tiempo -->
+                        <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-gradient-to-br from-cyan-500 to-emerald-500 dark:from-cyan-400 dark:to-emerald-400 shadow-[0_0_15px_rgba(34,211,238,0.4)] dark:shadow-[0_0_15px_rgba(34,211,238,0.6)] z-20 ring-4 ring-slate-50 dark:ring-slate-950 transition-transform group-hover/item:scale-125"></div>
+                        
+                        <!-- Contenedor de la Card (alternando arriba y abajo) -->
+                        <div class={`absolute w-full left-0 flex justify-center ${i % 2 === 0 ? 'bottom-1/2 mb-8' : 'top-1/2 mt-8'}`}>
+                            
+                            <div class={`card-hover w-full flex flex-col rounded-3xl border bg-white dark:bg-gradient-to-br dark:from-slate-900/90 dark:to-slate-950/90 backdrop-blur-md p-6 sm:p-8 transition-all hover:bg-slate-50 dark:hover:bg-slate-900/100 ${exp.destacado ? 'border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.15)] ring-1 ring-cyan-500/30' : 'border-slate-200 dark:border-white/10 shadow-sm'} max-h-[320px] overflow-y-auto custom-scrollbar`}>
+                                
+                                {exp.destacado && (
+                                    <span class="absolute top-0 right-0 rounded-bl-2xl rounded-tr-3xl bg-gradient-to-r from-cyan-500 to-emerald-500 px-4 py-1.5 text-[10px] font-bold uppercase tracking-widest text-white shadow-lg z-10">
+                                        {lang === 'es' ? 'Actualidad' : 'Present'}
+                                    </span>
+                                )}
+
+                                <!-- Header de la Card -->
+                                <div class="flex items-start gap-4 mb-4 border-b border-slate-100 dark:border-white/5 pb-4 shrink-0">
+                                    <span class={`flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl ${exp.destacado ? 'bg-cyan-100 dark:bg-cyan-500/20 text-cyan-600 dark:text-cyan-400 border border-cyan-200 dark:border-cyan-500/30' : 'bg-slate-100 dark:bg-white/5 text-slate-500 dark:text-slate-300 border border-slate-200 dark:border-white/10'} text-2xl shadow-inner`}>
+                                        {exp.icon}
+                                    </span>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-slate-900 dark:text-white leading-tight mb-1">{exp.cargo}</h3>
+                                        <p class="text-cyan-600 dark:text-cyan-400 font-semibold text-sm">{exp.empresa}</p>
+                                        
+                                        <div class="flex flex-wrap items-center gap-x-3 gap-y-2 mt-2 text-xs text-slate-500 dark:text-slate-400 font-medium">
+                                            <span class="flex items-center gap-1.5 bg-slate-100 dark:bg-white/5 px-2 py-1 rounded-md">
+                                                <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                                {exp.periodo}
+                                            </span>
+                                            <span class="flex items-center gap-1.5 bg-slate-100 dark:bg-white/5 px-2 py-1 rounded-md">
+                                                <svg class="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                                {exp.ubicacion}
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Contenido de Funciones -->
+                                <div class="flex-1 space-y-3">
+                                    <div>
+                                        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                            {exp.funciones.map(func => (
+                                                <li class="flex gap-2 items-start">
+                                                    <span class="text-cyan-500 mt-0.5 flex-shrink-0 text-xs">▹</span>
+                                                    <span>{func}</span>
+                                                </li>
+                                            ))}
+                                        </ul>
+                                    </div>
+
+                                    {exp.normativas && exp.normativas.length > 0 && (
+                                        <div class="pt-3 mt-3 border-t border-slate-100 dark:border-white/5">
+                                            <h4 class="text-[10px] font-semibold text-emerald-600 dark:text-emerald-500 uppercase tracking-widest mb-2">{lang === 'es' ? 'Normativas Aplicadas' : 'Applied Regulations'}</h4>
+                                            <div class="flex flex-wrap gap-1.5">
+                                                {exp.normativas.map(norm => (
+                                                    <span class="inline-flex items-center rounded-md bg-emerald-100 dark:bg-emerald-400/10 px-2 py-0.5 text-[10px] font-medium text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-400/20">
+                                                        {norm}
+                                                    </span>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    )}
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                ))}
+            </div>
+
+            <!-- Botones de Navegación -->
+            <button id="exp-prev" class="absolute left-0 top-1/2 -translate-y-1/2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-white p-3 rounded-full shadow-xl opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-50 dark:hover:bg-cyan-500 hover:border-cyan-300 dark:hover:border-cyan-400 disabled:opacity-0 z-20">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+            </button>
+            <button id="exp-next" class="absolute right-0 top-1/2 -translate-y-1/2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-white p-3 rounded-full shadow-xl opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-50 dark:hover:bg-cyan-500 hover:border-cyan-300 dark:hover:border-cyan-400 disabled:opacity-0 z-20">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </button>
+        </div>
+
+        <!-- Versión Móvil: Timeline vertical clásico -->
+        <div class="md:hidden mt-8 space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-cyan-400/50 dark:before:via-cyan-500/50 before:to-transparent">
+            {experiencia.map((exp, i) => (
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <!-- Icon -->
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 relative z-10 text-cyan-500 dark:text-cyan-400">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="10" r="5" /></svg>
+                    </div>
+                    <!-- Card -->
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-5 rounded-2xl border border-slate-200 dark:border-white/10 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm relative shadow-sm dark:shadow-xl">
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1">{exp.cargo}</h3>
+                        <p class="text-cyan-600 dark:text-cyan-400 font-semibold text-sm mb-2">{exp.empresa}</p>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-white/5 px-2 py-1 rounded inline-block mb-3">{exp.periodo}</span>
+                        <ul class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
+                            {exp.funciones.map(func => (
+                                <li class="flex gap-2 items-start">
+                                    <span class="text-cyan-500">▹</span>
+                                    <span>{func}</span>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+
+<style>
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+</style>
+
+<script>
+    const container = document.getElementById('exp-container');
+    const prevBtn = document.getElementById('exp-prev');
+    const nextBtn = document.getElementById('exp-next');
+
+    if (container && prevBtn && nextBtn) {
+        const scrollAmount = 400; // Distancia de salto para botones
+        let isHovered = false;
+        let isManuallyScrolling = false;
+        const scrollSpeed = 0.8; // Velocidad suave
+        
+        const updateButtons = () => {
+            if (container.scrollLeft <= 0) {
+                prevBtn.setAttribute('disabled', 'true');
+            } else {
+                prevBtn.removeAttribute('disabled');
+            }
+        };
+
+        const continuousScroll = () => {
+            if (!isHovered && !isManuallyScrolling) {
+                container.scrollLeft += scrollSpeed;
+                // Si llegamos al final, volver al inicio
+                if (container.scrollLeft >= container.scrollWidth - container.clientWidth - 1) {
+                    container.scrollLeft = 0;
+                }
+            }
+            updateButtons();
+            requestAnimationFrame(continuousScroll);
+        };
+
+        prevBtn.addEventListener('click', () => {
+            isManuallyScrolling = true;
+            container.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+            setTimeout(() => { isManuallyScrolling = false; }, 600); // Dar tiempo a que termine el smooth scroll
+        });
+
+        nextBtn.addEventListener('click', () => {
+            isManuallyScrolling = true;
+            container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            setTimeout(() => { isManuallyScrolling = false; }, 600);
+        });
+
+        container.addEventListener('mouseenter', () => isHovered = true);
+        container.addEventListener('mouseleave', () => isHovered = false);
+
+        // Iniciar
+        setTimeout(() => {
+            requestAnimationFrame(continuousScroll);
+        }, 100);
+    }
+</script>

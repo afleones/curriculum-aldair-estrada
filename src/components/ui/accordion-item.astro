@@ -1,0 +1,51 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    summary?: string;
+    open?: boolean;
+    class?: string;
+}
+const {
+    summary = "",
+    open = false,
+    class: className = "",
+    ...rest
+} = Astro.props as Props & Record<string, any>;
+---
+
+<details
+    data-slot="accordion-item"
+    class={cn("border-b last:border-b-0", className)}
+    open={open}
+    {...rest}
+>
+    <summary
+        data-slot="accordion-trigger"
+        class="focus-visible:border-ring focus-visible:ring-ring/50 flex flex-1 items-start justify-between gap-4 rounded-md py-4 text-left text-sm font-medium transition-all outline-none hover:underline focus-visible:ring-[3px]"
+    >
+        <span>{summary}</span>
+        <svg
+            class="text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            ><path
+                d="M6 9l6 6 6-6"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"></path></svg
+        >
+    </summary>
+    <div
+        data-slot="accordion-content"
+        class="overflow-hidden text-sm pt-0 pb-4"
+    >
+        <slot />
+    </div>
+</details>

@@ -1,0 +1,87 @@
+---
+import { getLangFromUrl, useTranslations } from '../i18n/ui';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const reconocimientosData = {
+    es: [
+        {
+            titulo: "Aprendiz Investigador SENA",
+            desc: "Reconocimiento por participación destacada en proyectos de investigación aplicada en el SENA.",
+            icon: "🔬",
+            color: "from-emerald-500 to-teal-400"
+        },
+        {
+            titulo: "Estudiante Investigador REDCOLSI",
+            desc: "Participación en la Red Colombiana de Semilleros de Investigación (Nodo Atlántico).",
+            icon: "🏅",
+            color: "from-blue-500 to-cyan-400"
+        },
+        {
+            titulo: "Mención Honorífica Académica",
+            desc: "Reconocimiento otorgado por alto rendimiento y excelencia académica.",
+            icon: "⭐",
+            color: "from-amber-400 to-yellow-500"
+        }
+    ],
+    en: [
+        {
+            titulo: "SENA Research Apprentice",
+            desc: "Recognition for outstanding participation in applied research projects at SENA.",
+            icon: "🔬",
+            color: "from-emerald-500 to-teal-400"
+        },
+        {
+            titulo: "REDCOLSI Research Student",
+            desc: "Participation in the Colombian Network of Research Seedbeds (Atlantic Node).",
+            icon: "🏅",
+            color: "from-blue-500 to-cyan-400"
+        },
+        {
+            titulo: "Academic Honorable Mention",
+            desc: "Recognition awarded for high performance and academic excellence.",
+            icon: "⭐",
+            color: "from-amber-400 to-yellow-500"
+        }
+    ]
+};
+
+const reconocimientos = reconocimientosData[lang] || reconocimientosData.es;
+---
+
+<section id="reconocimientos" class="py-24 bg-gradient-to-b from-white to-slate-50 dark:from-slate-950 dark:to-slate-900 overflow-hidden relative transition-colors duration-300">
+    
+    <!-- Background pattern -->
+    <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-10 dark:opacity-20 pointer-events-none"></div>
+
+    <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-16 reveal">
+            <h2 class="section-title text-slate-900 dark:text-white">
+                {lang === 'es' ? 'Premios y' : 'Awards and'} <span>{lang === 'es' ? 'Reconocimientos' : 'Recognitions'}</span>
+            </h2>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3 reveal">
+            {reconocimientos.map((item, i) => (
+                <div class={`card-hover reveal reveal-delay-${i + 1} flex flex-col items-center text-center rounded-3xl border border-slate-200 dark:border-white/5 bg-white dark:bg-white/5 p-8 backdrop-blur shadow-sm dark:shadow-xl relative overflow-hidden group`}>
+                    
+                    <!-- Glow effect on hover -->
+                    <div class={`absolute inset-0 bg-gradient-to-b ${item.color} opacity-0 transition-opacity duration-500 group-hover:opacity-[0.05] dark:group-hover:opacity-10`}></div>
+
+                    <div class={`relative flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br ${item.color} mb-6 shadow-lg transform transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6`}>
+                        <div class="absolute inset-1 rounded-full bg-slate-50 dark:bg-slate-900 flex items-center justify-center">
+                            <span class="text-3xl">{item.icon}</span>
+                        </div>
+                    </div>
+
+                    <h3 class="font-bold text-lg text-slate-900 dark:text-white mb-3">{item.titulo}</h3>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{item.desc}</p>
+                    
+                </div>
+            ))}
+        </div>
+
+    </div>
+</section>

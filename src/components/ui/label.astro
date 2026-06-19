@@ -1,0 +1,30 @@
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    for?: string;
+    class?: string;
+}
+
+const {
+    for: htmlFor,
+    class: className = "",
+    ...rest
+} = Astro.props as Props & Record<string, any>;
+---
+
+<label
+    data-slot="label"
+    for={htmlFor}
+    class={cn(
+        "flex items-center gap-2 text-sm leading-none font-medium select-none",
+        className,
+    )}
+    {...rest}
+>
+    <slot />
+</label>

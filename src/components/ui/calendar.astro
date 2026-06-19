@@ -1,0 +1,19 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    class?: string;
+}
+const { class: className = "", ...rest } = Astro.props as Props &
+    Record<string, any>;
+---
+
+<div data-slot="calendar" class={cn("p-3", className)} {...rest}>
+    <!-- Replaced react-day-picker with static slot. Add interactive calendar later if needed. -->
+    <slot />
+</div>

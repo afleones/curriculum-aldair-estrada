@@ -1,0 +1,265 @@
+---
+import { getLangFromUrl, useTranslations } from '../i18n/ui';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const categoriasCursosData = {
+    es: [
+        {
+            titulo: "Trabajo Seguro en Alturas",
+            icon: "🧗‍♂️",
+            color: "from-blue-500 to-cyan-400",
+            cursos: [
+                "Coordinador de Trabajo Seguro en Alturas (80h)",
+                "Trabajo Seguro en Alturas Avanzado (40h)",
+                "Reentrenamiento Trabajo Seguro en Alturas (20h)",
+                "Actualización de Coordinadores para Trabajo en Alturas (16h)",
+                "Administrativo para Jefes de Trabajo Seguro en Alturas (10h)"
+            ]
+        },
+        {
+            titulo: "Seguridad y Emergencias",
+            icon: "🚑",
+            color: "from-rose-500 to-red-400",
+            cursos: [
+                "Seguridad en Espacios Confinados (8h)",
+                "Primeros Auxilios Avanzados (20h)",
+                "Primeros Auxilios ARL Sura",
+                "Acciones Básicas para la Atención de Personas con Afectación de la Salud (40h)"
+            ]
+        },
+        {
+            titulo: "Gestión SST",
+            icon: "🛡️",
+            color: "from-emerald-500 to-teal-400",
+            cursos: [
+                "Sistema de Gestión de Seguridad y Salud en el Trabajo (50h)",
+                "Implementación del SG-SST",
+                "Actualización del SG-SST",
+                "Básico de Salud Ocupacional",
+                "Identificación de Peligros y Valoración de Riesgos",
+                "Investigación de Accidentes Laborales",
+                "Supervisión y Gestión de Residuos Peligrosos (RESPEL)"
+            ]
+        },
+        {
+            titulo: "Calidad e ISO",
+            icon: "✅",
+            color: "from-indigo-500 to-blue-400",
+            cursos: [
+                "Auditoría Interna ISO 9001:2015",
+                "Evaluación y Mejora ISO 9001:2015",
+                "Documentación de Sistemas de Gestión ISO 9001:2015"
+            ]
+        },
+        {
+            titulo: "Medio Ambiente",
+            icon: "🌿",
+            color: "from-green-500 to-emerald-400",
+            cursos: [
+                "Derecho Ambiental",
+                "Operación de Sistemas de Potabilización de Agua",
+                "Gestión de Residuos Peligrosos"
+            ]
+        },
+        {
+            titulo: "Educación y Docencia",
+            icon: "👨‍🏫",
+            color: "from-amber-500 to-orange-400",
+            cursos: [
+                "Docencia Universitaria",
+                "Formación Profesional Integral por Competencias",
+                "Formación en Ambientes Virtuales de Aprendizaje"
+            ]
+        }
+    ],
+    en: [
+        {
+            titulo: "Safe Work at Heights",
+            icon: "🧗‍♂️",
+            color: "from-blue-500 to-cyan-400",
+            cursos: [
+                "Safe Work at Heights Coordinator (80h)",
+                "Advanced Safe Work at Heights (40h)",
+                "Safe Work at Heights Retraining (20h)",
+                "Coordinator Update for Work at Heights (16h)",
+                "Administrative for Safe Work at Heights Managers (10h)"
+            ]
+        },
+        {
+            titulo: "Safety and Emergencies",
+            icon: "🚑",
+            color: "from-rose-500 to-red-400",
+            cursos: [
+                "Safety in Confined Spaces (8h)",
+                "Advanced First Aid (20h)",
+                "First Aid ARL Sura",
+                "Basic Actions for the Care of People with Health Conditions (40h)"
+            ]
+        },
+        {
+            titulo: "OHS Management",
+            icon: "🛡️",
+            color: "from-emerald-500 to-teal-400",
+            cursos: [
+                "Occupational Health and Safety Management System (50h)",
+                "OHSMS Implementation",
+                "OHSMS Update",
+                "Basic Occupational Health",
+                "Hazard Identification and Risk Assessment",
+                "Occupational Accident Investigation",
+                "Supervision and Management of Hazardous Waste (RESPEL)"
+            ]
+        },
+        {
+            titulo: "Quality and ISO",
+            icon: "✅",
+            color: "from-indigo-500 to-blue-400",
+            cursos: [
+                "Internal Audit ISO 9001:2015",
+                "Evaluation and Improvement ISO 9001:2015",
+                "Management Systems Documentation ISO 9001:2015"
+            ]
+        },
+        {
+            titulo: "Environment",
+            icon: "🌿",
+            color: "from-green-500 to-emerald-400",
+            cursos: [
+                "Environmental Law",
+                "Water Purification Systems Operation",
+                "Hazardous Waste Management"
+            ]
+        },
+        {
+            titulo: "Education and Teaching",
+            icon: "👨‍🏫",
+            color: "from-amber-500 to-orange-400",
+            cursos: [
+                "University Teaching",
+                "Comprehensive Vocational Training by Competencies",
+                "Training in Virtual Learning Environments"
+            ]
+        }
+    ]
+};
+
+const categoriasCursos = categoriasCursosData[lang] || categoriasCursosData.es;
+---
+
+<section id="cursos" class="py-24 bg-slate-100 dark:bg-slate-900 transition-colors duration-300">
+    <div class="mx-auto max-w-[90rem] px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14 reveal">
+            <div class="section-badge mx-auto w-fit border-blue-200 dark:border-blue-400/30 text-blue-700 dark:text-blue-400 bg-blue-100 dark:bg-blue-400/10">
+                <svg class="h-3 w-3" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"/></svg>
+                {t('cur.badge')}
+            </div>
+            <h2 class="section-title text-slate-900 dark:text-white">
+                {t('cur.title')} <span>{t('cur.title.highlight')}</span>
+            </h2>
+            <p class="mt-4 text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
+                {t('cur.subtitle')}
+            </p>
+        </div>
+
+        <div class="relative group reveal">
+            <div 
+                id="cursos-container"
+                class="flex gap-6 overflow-x-auto pb-8 pt-4 px-4 scroll-smooth hide-scrollbar"
+                style="scrollbar-width: none; -ms-overflow-style: none;"
+            >
+                {categoriasCursos.map((categoria, i) => (
+                    <div class="shrink-0 w-[85vw] sm:w-[400px] flex">
+                        <div class="card-hover w-full flex flex-col rounded-2xl border border-slate-200 dark:border-white/10 bg-white/80 dark:bg-slate-950/50 p-6 sm:p-8 backdrop-blur transition-all hover:bg-white dark:hover:bg-slate-950/80 hover:border-slate-300 dark:hover:border-white/20 shadow-sm dark:shadow-none">
+                            
+                            <div class="flex items-center gap-4 mb-6 pb-4 border-b border-slate-100 dark:border-white/5 shrink-0">
+                                <div class={`flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${categoria.color} bg-opacity-20 shadow-inner border border-white/50 dark:border-white/10 text-2xl`}
+                                    style={`background: linear-gradient(135deg, rgba(var(--c1), 0.2), rgba(var(--c2), 0.1))`}>
+                                    {categoria.icon}
+                                </div>
+                                <h3 class="font-bold text-slate-900 dark:text-white text-lg leading-tight">{categoria.titulo}</h3>
+                            </div>
+
+                            <ul class="space-y-3 flex-1">
+                                {categoria.cursos.map(curso => (
+                                    <li class="flex items-start gap-2 text-sm text-slate-600 dark:text-slate-300">
+                                        <span class="text-slate-400 dark:text-slate-500 mt-1 flex-shrink-0 text-[10px]">▹</span>
+                                        <span class="leading-relaxed">{curso}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                ))}
+            </div>
+
+            <!-- Botones de Navegación -->
+            <button id="cursos-prev" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-white p-3 rounded-full shadow-xl opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-50 dark:hover:bg-cyan-500 hover:border-cyan-300 dark:hover:border-cyan-400 disabled:opacity-0 hidden sm:flex z-20">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+            </button>
+            <button id="cursos-next" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-white p-3 rounded-full shadow-xl opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-50 dark:hover:bg-cyan-500 hover:border-cyan-300 dark:hover:border-cyan-400 disabled:opacity-0 hidden sm:flex z-20">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<style>
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+</style>
+
+<script>
+    const cursContainer = document.getElementById('cursos-container');
+    const cursPrevBtn = document.getElementById('cursos-prev');
+    const cursNextBtn = document.getElementById('cursos-next');
+
+    if (cursContainer && cursPrevBtn && cursNextBtn) {
+        const scrollAmount = 400;
+        let cursIsHovered = false;
+        let isManuallyScrolling = false;
+        const scrollSpeed = 0.8;
+        
+        const updateCursButtons = () => {
+            if (cursContainer.scrollLeft <= 0) {
+                cursPrevBtn.setAttribute('disabled', 'true');
+            } else {
+                cursPrevBtn.removeAttribute('disabled');
+            }
+        };
+
+        const cursContinuousScroll = () => {
+            if (!cursIsHovered && !isManuallyScrolling) {
+                cursContainer.scrollLeft += scrollSpeed;
+                if (cursContainer.scrollLeft >= cursContainer.scrollWidth - cursContainer.clientWidth - 1) {
+                    cursContainer.scrollLeft = 0;
+                }
+            }
+            updateCursButtons();
+            requestAnimationFrame(cursContinuousScroll);
+        };
+
+        cursPrevBtn.addEventListener('click', () => {
+            isManuallyScrolling = true;
+            cursContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+            setTimeout(() => { isManuallyScrolling = false; }, 600);
+        });
+
+        cursNextBtn.addEventListener('click', () => {
+            isManuallyScrolling = true;
+            cursContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            setTimeout(() => { isManuallyScrolling = false; }, 600);
+        });
+
+        cursContainer.addEventListener('mouseenter', () => cursIsHovered = true);
+        cursContainer.addEventListener('mouseleave', () => cursIsHovered = false);
+
+        setTimeout(() => {
+            requestAnimationFrame(cursContinuousScroll);
+        }, 100);
+    }
+</script>

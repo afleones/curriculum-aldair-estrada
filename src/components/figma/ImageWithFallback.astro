@@ -1,0 +1,32 @@
+---
+interface Props {
+    src?: string;
+    alt?: string;
+    class?: string;
+    style?: Record<string, any> | string;
+}
+
+const {
+    src = "",
+    alt = "",
+    class: className = "",
+    style = undefined,
+    ...rest
+} = Astro.props as Props & Record<string, any>;
+const dataAttrs: Record<string, string> = {};
+if (src) dataAttrs["data-original-url"] = src;
+---
+
+<img
+    data-component="image-with-fallback"
+    src={src}
+    alt={alt}
+    class={className}
+    {...rest}
+    {...dataAttrs}
+/>
+
+<script type="module">
+    import initImageWithFallback from "./imageWithFallback.client.ts";
+    initImageWithFallback();
+</script>

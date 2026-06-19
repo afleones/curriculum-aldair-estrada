@@ -1,0 +1,28 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    class?: string;
+}
+const { class: className = "", ...rest } = Astro.props as Props &
+    Record<string, any>;
+---
+
+<nav
+    aria-label="breadcrumb"
+    data-slot="breadcrumb"
+    class={cn(className)}
+    {...rest}
+>
+    <ol
+        data-slot="breadcrumb-list"
+        class="flex flex-wrap items-center gap-1.5 text-sm"
+    >
+        <slot />
+    </ol>
+</nav>

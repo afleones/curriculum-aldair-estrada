@@ -1,0 +1,192 @@
+---
+import { getLangFromUrl, useTranslations } from '../i18n/ui';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const competenciasData = {
+    es: [
+        {
+            icon: "📜",
+            title: "Normativas SST",
+            desc: "Implementación de normativas nacionales e internacionales en SST",
+            level: 95,
+            color: "from-cyan-500 to-cyan-400",
+        },
+        {
+            icon: "🔍",
+            title: "Inspecciones y EPP",
+            desc: "Inspecciones de seguridad y gestión de Equipos de Protección Personal",
+            level: 92,
+            color: "from-emerald-500 to-emerald-400",
+        },
+        {
+            icon: "⚠️",
+            title: "Análisis de Riesgos",
+            desc: "Análisis de riesgos y elaboración de permisos de trabajo",
+            level: 90,
+            color: "from-cyan-500 to-emerald-400",
+        },
+        {
+            icon: "🔬",
+            title: "Investigación de Incidentes",
+            desc: "Investigación de incidentes y accidentes laborales bajo metodologías validadas",
+            level: 88,
+            color: "from-violet-500 to-violet-400",
+        },
+        {
+            icon: "⚙️",
+            title: "Sistemas Integrados",
+            desc: "Diseño e implementación de Sistemas Integrados de Gestión",
+            level: 85,
+            color: "from-indigo-500 to-indigo-400",
+        },
+        {
+            icon: "⚖️",
+            title: "Cumplimiento Legal",
+            desc: "Cumplimiento legal en SST y seguimiento a requisitos normativos",
+            level: 93,
+            color: "from-amber-500 to-amber-400",
+        },
+        {
+            icon: "📈",
+            title: "Indicadores SST",
+            desc: "Gestión y seguimiento de indicadores de seguridad y salud",
+            level: 82,
+            color: "from-rose-500 to-rose-400",
+        },
+        {
+            icon: "🎓",
+            title: "Formación de Personal",
+            desc: "Formación y entrenamiento de personal en SST y tareas de alto riesgo",
+            level: 96,
+            color: "from-teal-500 to-teal-400",
+        },
+    ],
+    en: [
+        {
+            icon: "📜",
+            title: "OHS Regulations",
+            desc: "Implementation of national and international OHS regulations",
+            level: 95,
+            color: "from-cyan-500 to-cyan-400",
+        },
+        {
+            icon: "🔍",
+            title: "Inspections and PPE",
+            desc: "Safety inspections and Personal Protective Equipment management",
+            level: 92,
+            color: "from-emerald-500 to-emerald-400",
+        },
+        {
+            icon: "⚠️",
+            title: "Risk Analysis",
+            desc: "Risk analysis and elaboration of work permits",
+            level: 90,
+            color: "from-cyan-500 to-emerald-400",
+        },
+        {
+            icon: "🔬",
+            title: "Incident Investigation",
+            desc: "Investigation of incidents and occupational accidents under validated methodologies",
+            level: 88,
+            color: "from-violet-500 to-violet-400",
+        },
+        {
+            icon: "⚙️",
+            title: "Integrated Systems",
+            desc: "Design and implementation of Integrated Management Systems",
+            level: 85,
+            color: "from-indigo-500 to-indigo-400",
+        },
+        {
+            icon: "⚖️",
+            title: "Legal Compliance",
+            desc: "Legal compliance in OHS and follow-up on regulatory requirements",
+            level: 93,
+            color: "from-amber-500 to-amber-400",
+        },
+        {
+            icon: "📈",
+            title: "OHS Indicators",
+            desc: "Management and tracking of health and safety indicators",
+            level: 82,
+            color: "from-rose-500 to-rose-400",
+        },
+        {
+            icon: "🎓",
+            title: "Staff Training",
+            desc: "Training and coaching of staff in OHS and high-risk tasks",
+            level: 96,
+            color: "from-teal-500 to-teal-400",
+        },
+    ]
+};
+
+const competencias = competenciasData[lang] || competenciasData.es;
+---
+
+<section id="competencias" class="py-24 bg-slate-100 dark:bg-slate-900 transition-colors duration-300">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14 reveal">
+            <div class="section-badge mx-auto w-fit bg-cyan-100 dark:bg-cyan-500/10 border-cyan-200 dark:border-cyan-500/20 text-cyan-700 dark:text-cyan-400">
+                <svg class="h-3 w-3" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"/></svg>
+                {lang === 'es' ? 'Nivel de Dominio' : 'Mastery Level'}
+            </div>
+            <h2 class="section-title text-slate-900 dark:text-white">
+                <span>{t('nav.competencias')}</span> {lang === 'es' ? 'Profesionales' : 'Professionals'}
+            </h2>
+            <p class="mt-4 text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
+                {lang === 'es' 
+                    ? 'Competencias desarrolladas a través de la formación académica, certificaciones y experiencia práctica en campo.' 
+                    : 'Competencies developed through academic training, certifications, and practical field experience.'}
+            </p>
+        </div>
+
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
+            {competencias.map((comp, i) => (
+                <div class={`card-hover reveal reveal-delay-${(i % 4) + 1} rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-950/60 p-6 backdrop-blur shadow-sm dark:shadow-none`}>
+                    <div class="flex items-start gap-4 mb-4">
+                        <span class={`flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${comp.color} bg-opacity-15 text-xl shadow-lg border border-slate-100 dark:border-transparent`}
+                            style={`background: linear-gradient(135deg, rgba(var(--c1), 0.15), rgba(var(--c2), 0.1))`}>
+                            {comp.icon}
+                        </span>
+                        <div class="flex-1 min-w-0">
+                            <div class="flex items-center justify-between gap-2">
+                                <h3 class="font-semibold text-slate-900 dark:text-white text-sm leading-tight">{comp.title}</h3>
+                                <span class={`text-xs font-bold bg-gradient-to-r ${comp.color} bg-clip-text text-transparent flex-shrink-0`}>{comp.level}%</span>
+                            </div>
+                            <p class="mt-1 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">{comp.desc}</p>
+                        </div>
+                    </div>
+                    <div class="progress-bar bg-slate-100 dark:bg-white/10">
+                        <div
+                            class={`progress-fill bg-gradient-to-r ${comp.color}`}
+                            style={`--progress-width: ${comp.level}%`}
+                            data-progress={comp.level}
+                        ></div>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </div>
+</section>
+
+<script>
+    // Animate progress bars on scroll
+    const progressFills = document.querySelectorAll('.progress-fill');
+    const progressObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const fill = entry.target as HTMLElement;
+                const progress = fill.getAttribute('data-progress');
+                fill.style.setProperty('--progress-width', `${progress}%`);
+                fill.classList.add('animated');
+                progressObserver.unobserve(fill);
+            }
+        });
+    }, { threshold: 0.3 });
+
+    progressFills.forEach(el => progressObserver.observe(el));
+</script>

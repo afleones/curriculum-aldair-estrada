@@ -1,0 +1,27 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    class?: string;
+}
+const { class: className = "", ...rest } = Astro.props as Props &
+    Record<string, any>;
+---
+
+<div data-slot="alert-dialog" class={cn(className)} {...rest}>
+    <slot name="trigger" />
+    <slot name="portal" />
+    <div data-slot="alert-dialog-overlay"><slot name="overlay" /></div>
+    <div data-slot="alert-dialog-content"><slot name="content" /></div>
+    <div data-slot="alert-dialog-header"><slot name="header" /></div>
+    <div data-slot="alert-dialog-footer"><slot name="footer" /></div>
+    <div data-slot="alert-dialog-title"><slot name="title" /></div>
+    <div data-slot="alert-dialog-description"><slot name="description" /></div>
+    <div data-slot="alert-dialog-action"><slot name="action" /></div>
+    <div data-slot="alert-dialog-cancel"><slot name="cancel" /></div>
+</div>

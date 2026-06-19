@@ -1,0 +1,33 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    checked?: boolean;
+    class?: string;
+    name?: string;
+}
+const {
+    checked = false,
+    class: className = "",
+    name,
+    ...rest
+} = Astro.props as Props & Record<string, any>;
+---
+
+<label
+    data-slot="checkbox"
+    class={cn("inline-flex items-center gap-2", className)}
+>
+    <input
+        type="checkbox"
+        name={name}
+        checked={checked}
+        aria-checked={checked}
+    />
+    <slot />
+</label>

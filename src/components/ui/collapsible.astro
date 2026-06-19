@@ -1,0 +1,25 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    summary?: string;
+    open?: boolean;
+    class?: string;
+}
+const {
+    summary = "",
+    open = false,
+    class: className = "",
+    ...rest
+} = Astro.props as Props & Record<string, any>;
+---
+
+<details data-slot="collapsible" class={cn(className)} open={open} {...rest}>
+    <summary data-slot="collapsible-trigger">{summary}</summary>
+    <div data-slot="collapsible-content"><slot /></div>
+</details>

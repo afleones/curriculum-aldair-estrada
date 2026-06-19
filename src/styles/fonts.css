@@ -1,0 +1,10 @@
+/* Fonts placeholder: define default font stack and make file non-empty so PostCSS stops warning. */
+:root {
+    --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans);
+    }
+}

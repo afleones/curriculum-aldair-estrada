@@ -1,0 +1,222 @@
+---
+import { getLangFromUrl, useTranslations } from '../i18n/ui';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const educacionData = {
+    es: [
+        {
+            titulo: "Administrador de la Seguridad y Salud en el Trabajo",
+            institucion: "Universidad del Magdalena",
+            fecha: "Agosto 2024",
+            icon: "🎓",
+            color: "from-cyan-500 to-cyan-400",
+            destacado: true
+        },
+        {
+            titulo: "Tecnólogo en Gestión Integrada de la Calidad, Medio Ambiente, Seguridad y Salud Ocupacional",
+            institucion: "SENA",
+            fecha: "Noviembre 2020",
+            icon: "🏅",
+            color: "from-emerald-500 to-emerald-400",
+            destacado: true
+        },
+        {
+            titulo: "Técnico en Seguridad Ocupacional",
+            institucion: "Corporación Técnica del Norte",
+            fecha: "Julio 2018",
+            icon: "📜",
+            color: "from-amber-500 to-amber-400",
+            destacado: true
+        },
+        {
+            titulo: "Bachiller Académico",
+            institucion: "Institución Educativa Distrital Juan Acosta Solera",
+            fecha: "Diciembre 2015",
+            icon: "🏫",
+            color: "from-slate-400 to-slate-300",
+            destacado: true
+        }
+    ],
+    en: [
+        {
+            titulo: "Occupational Health and Safety Administrator",
+            institucion: "Universidad del Magdalena",
+            fecha: "August 2024",
+            icon: "🎓",
+            color: "from-cyan-500 to-cyan-400",
+            destacado: true
+        },
+        {
+            titulo: "Technologist in Integrated Quality, Environment, and OHS Management",
+            institucion: "SENA",
+            fecha: "November 2020",
+            icon: "🏅",
+            color: "from-emerald-500 to-emerald-400",
+            destacado: true
+        },
+        {
+            titulo: "Occupational Safety Technician",
+            institucion: "Corporación Técnica del Norte",
+            fecha: "July 2018",
+            icon: "📜",
+            color: "from-amber-500 to-amber-400",
+            destacado: true
+        },
+        {
+            titulo: "High School Graduate",
+            institucion: "Institución Educativa Distrital Juan Acosta Solera",
+            fecha: "December 2015",
+            icon: "🏫",
+            color: "from-slate-400 to-slate-300",
+            destacado: true
+        }
+    ]
+};
+
+const educacion = educacionData[lang] || educacionData.es;
+---
+
+<section id="educacion" class="py-24 bg-gradient-to-b from-slate-50 to-white dark:from-slate-900 dark:to-slate-950 overflow-hidden relative transition-colors duration-300">
+    <div class="mx-auto max-w-[90rem] px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14 reveal">
+            <div class="section-badge mx-auto w-fit bg-cyan-100 dark:bg-cyan-500/10 border-cyan-200 dark:border-cyan-500/20 text-cyan-700 dark:text-cyan-400">
+                <svg class="h-3 w-3" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"/></svg>
+                {t('nav.formacion')}
+            </div>
+            <h2 class="section-title text-slate-900 dark:text-white">
+                {t('edu.title')} <span>{t('edu.title.highlight')}</span>
+            </h2>
+            <p class="mt-4 text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
+                {t('edu.subtitle')}
+            </p>
+        </div>
+
+        <!-- Contenedor Timeline Alternado -->
+        <div class="relative group mt-8 hidden md:block w-full">
+            <div 
+                id="edu-container"
+                class="flex gap-4 overflow-x-auto px-12 py-12 scroll-smooth hide-scrollbar relative z-10 w-full"
+                style="scrollbar-width: none; -ms-overflow-style: none; height: 500px;"
+            >
+                <!-- Línea central horizontal -->
+                <div class="absolute top-1/2 left-0 w-[2000px] h-0.5 bg-gradient-to-r from-emerald-400/80 via-cyan-400/50 to-transparent dark:from-emerald-500/80 dark:via-cyan-500/50 -translate-y-1/2 z-0 pointer-events-none"></div>
+
+                {educacion.map((edu, i) => (
+                    <div class="shrink-0 w-[400px] xl:w-[450px] h-full relative group/item">
+                        
+                        <!-- Nodo de la línea de tiempo -->
+                        <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-gradient-to-br from-cyan-500 to-emerald-500 dark:from-cyan-400 dark:to-emerald-400 shadow-[0_0_15px_rgba(34,211,238,0.4)] dark:shadow-[0_0_15px_rgba(34,211,238,0.6)] z-20 ring-4 ring-slate-50 dark:ring-slate-950 transition-transform group-hover/item:scale-125"></div>
+                        
+                        <!-- Contenedor de la Card -->
+                        <div class={`absolute w-full left-0 flex justify-center ${i % 2 === 0 ? 'bottom-1/2 mb-8' : 'top-1/2 mt-8'}`}>
+                            
+                            <div class={`card-hover w-full flex flex-col rounded-3xl border border-slate-200 dark:border-white/10 bg-white/80 dark:bg-slate-900/50 p-6 sm:p-8 backdrop-blur overflow-hidden group-hover:border-cyan-300 dark:group-hover:border-white/20 transition-all max-h-[260px] shadow-sm dark:shadow-none`}>
+                                
+                                <div class={`absolute -right-10 -top-10 h-32 w-32 rounded-full bg-gradient-to-br ${edu.color} opacity-10 blur-2xl transition-all group-hover:opacity-20 group-hover:scale-150`}></div>
+                                
+                                <span class={`flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br ${edu.color} bg-opacity-10 text-2xl shadow-inner border border-slate-100 dark:border-white/5 mb-4`}>
+                                    {edu.icon}
+                                </span>
+                                
+                                <h3 class="font-bold text-slate-900 dark:text-white text-lg leading-snug mb-2 flex-1">{edu.titulo}</h3>
+                                
+                                <div class="mt-auto pt-4 border-t border-slate-100 dark:border-white/5">
+                                    <p class="text-slate-600 dark:text-slate-300 font-medium text-sm">{edu.institucion}</p>
+                                    <p class="text-cyan-600 dark:text-cyan-400 font-mono text-xs mt-1 flex items-center gap-1.5">
+                                        <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                        {lang === 'es' ? 'Graduado:' : 'Graduated:'} {edu.fecha}
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                ))}
+            </div>
+
+            <!-- Botones de Navegación -->
+            <button id="edu-prev" class="absolute left-0 top-1/2 -translate-y-1/2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-white p-3 rounded-full shadow-xl opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-50 dark:hover:bg-cyan-500 hover:border-cyan-300 dark:hover:border-cyan-400 disabled:opacity-0 z-20">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+            </button>
+            <button id="edu-next" class="absolute right-0 top-1/2 -translate-y-1/2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-white p-3 rounded-full shadow-xl opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-50 dark:hover:bg-cyan-500 hover:border-cyan-300 dark:hover:border-cyan-400 disabled:opacity-0 z-20">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </button>
+        </div>
+
+        <!-- Versión Móvil: Timeline vertical -->
+        <div class="md:hidden mt-8 space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-cyan-400/50 dark:before:via-cyan-500/50 before:to-transparent">
+            {educacion.map((edu, i) => (
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 relative z-10 text-cyan-600 dark:text-cyan-400">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="10" r="5" /></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-5 rounded-2xl border border-slate-200 dark:border-white/10 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm relative shadow-sm dark:shadow-xl">
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1">{edu.titulo}</h3>
+                        <p class="text-cyan-600 dark:text-cyan-400 font-semibold text-sm mb-2">{edu.institucion}</p>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-white/5 px-2 py-1 rounded inline-block">{edu.fecha}</span>
+                    </div>
+                </div>
+            ))}
+        </div>
+        
+    </div>
+</section>
+
+<style>
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+</style>
+
+<script>
+    const eduContainer = document.getElementById('edu-container');
+    const eduPrevBtn = document.getElementById('edu-prev');
+    const eduNextBtn = document.getElementById('edu-next');
+
+    if (eduContainer && eduPrevBtn && eduNextBtn) {
+        const scrollAmount = 400;
+        let eduIsHovered = false;
+        let isManuallyScrolling = false;
+        const scrollSpeed = 0.8;
+        
+        const updateEduButtons = () => {
+            if (eduContainer.scrollLeft <= 0) {
+                eduPrevBtn.setAttribute('disabled', 'true');
+            } else {
+                eduPrevBtn.removeAttribute('disabled');
+            }
+        };
+
+        const eduContinuousScroll = () => {
+            if (!eduIsHovered && !isManuallyScrolling) {
+                eduContainer.scrollLeft += scrollSpeed;
+                if (eduContainer.scrollLeft >= eduContainer.scrollWidth - eduContainer.clientWidth - 1) {
+                    eduContainer.scrollLeft = 0;
+                }
+            }
+            updateEduButtons();
+            requestAnimationFrame(eduContinuousScroll);
+        };
+
+        eduPrevBtn.addEventListener('click', () => {
+            isManuallyScrolling = true;
+            eduContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+            setTimeout(() => { isManuallyScrolling = false; }, 600);
+        });
+
+        eduNextBtn.addEventListener('click', () => {
+            isManuallyScrolling = true;
+            eduContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            setTimeout(() => { isManuallyScrolling = false; }, 600);
+        });
+
+        eduContainer.addEventListener('mouseenter', () => eduIsHovered = true);
+        eduContainer.addEventListener('mouseleave', () => eduIsHovered = false);
+
+        setTimeout(() => {
+            requestAnimationFrame(eduContinuousScroll);
+        }, 100);
+    }
+</script>

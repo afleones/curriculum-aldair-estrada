@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import PerfilProfesional from "../components/PerfilProfesional.astro";
+import Licencias from "../components/Licencias.astro";
+import Habilidades from "../components/Habilidades.astro";
+import Competencias from "../components/Competencias.astro";
+import Experiencia from "../components/Experiencia.astro";
+import Educacion from "../components/Educacion.astro";
+import Cursos from "../components/Cursos.astro";
+import Reconocimientos from "../components/Reconocimientos.astro";
+import Referencias from "../components/Referencias.astro";
+import Footer from "../components/Footer.astro";
+
+/* 
+Orden Solicitado:
+1. Hero / Presentación
+2. Badge Licencia SST Nacional Vigente (integrado en Hero)
+3. Perfil Profesional
+4. Habilidades
+5. Competencias
+6. Referencias Laborales
+7. Referencias Personales (Integradas en el componente Referencias.astro)
+8. Experiencia Laboral
+9. Formación Académica (Educación)
+10. Licencias y Certificaciones (Detalle Premium de la licencia)
+11. Cursos y Diplomados
+12. Reconocimientos
+*/
+---
+
+<BaseLayout>
+    <main>
+        <Hero />
+        <PerfilProfesional />
+        <Habilidades />
+        <Competencias />
+        <Referencias />
+        <Experiencia />
+        <Educacion />
+        <Licencias />
+        <Cursos />
+        <Reconocimientos />
+    </main>
+    <Footer />
+</BaseLayout>

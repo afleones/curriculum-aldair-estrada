@@ -1,0 +1,117 @@
+---
+const studies = [
+    {
+        title: "Formación profesional en SST",
+        text: "Base técnica para la gestión integral de riesgos, normativa y programas de prevención.",
+    },
+    {
+        title: "Diplomado en SG-SST",
+        text: "Estructura metodológica para diseñar, implementar y mantener sistemas de gestión efectivos.",
+    },
+    {
+        title: "Auditor interno ISO 45001",
+        text: "Herramientas para evaluar cumplimiento, detectar oportunidades y fortalecer la mejora continua.",
+    },
+    {
+        title: "Actualización continua",
+        text: "Capacitaciones permanentes en investigación de accidentes, primeros auxilios y control de riesgos.",
+    },
+];
+
+const services = [
+    {
+        title: "Implementación de SG-SST",
+        text: "Diseño, documentación, puesta en marcha y seguimiento del sistema de gestión.",
+    },
+    {
+        title: "Capacitaciones y sensibilización",
+        text: "Charlas, talleres y formación práctica para fortalecer la cultura preventiva.",
+    },
+    {
+        title: "Auditorías y diagnósticos",
+        text: "Revisión de procesos, identificación de brechas y planes de mejora con evidencia.",
+    },
+    {
+        title: "Matriz legal y cumplimiento",
+        text: "Actualización normativa, seguimiento de requisitos y control documental.",
+    },
+    {
+        title: "Investigación de incidentes",
+        text: "Análisis de causas, acciones correctivas y acompañamiento para evitar recurrencias.",
+    },
+    {
+        title: "Programas de prevención",
+        text: "Planes de riesgo, vigilancia epidemiológica y acciones focalizadas por proceso.",
+    },
+];
+---
+
+<section id="estudios" class="bg-white py-24 sm:py-28">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center">
+            <p
+                class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-700"
+            >
+                Estudios y certificaciones
+            </p>
+            <h2
+                class="mt-4 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl"
+            >
+                Formación que respalda el perfil profesional
+            </h2>
+            <p class="mt-5 text-lg leading-8 text-slate-600">
+                Espacio pensado para mostrar la preparación técnica, las
+                certificaciones relevantes y el crecimiento profesional continuo
+                en Seguridad y Salud en el Trabajo.
+            </p>
+        </div>
+
+        <div class="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            {
+                studies.map((study) => (
+                    <article class="rounded-[1.75rem] border border-slate-200 bg-slate-50 p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70">
+                        <div class="mb-4 inline-flex rounded-2xl bg-cyan-100 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-900">
+                            Certificación
+                        </div>
+                        <h3 class="text-xl font-semibold text-slate-950">
+                            {study.title}
+                        </h3>
+                        <p class="mt-3 text-sm leading-7 text-slate-600">
+                            {study.text}
+                        </p>
+                    </article>
+                ))
+            }
+        </div>
+
+        <div id="servicios" class="mt-24">
+            <div class="mx-auto max-w-3xl text-center">
+                <p
+                    class="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-700"
+                >
+                    Servicios que ofrece
+                </p>
+                <h2
+                    class="mt-4 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl"
+                >
+                    Soluciones prácticas para empresas y equipos de trabajo
+                </h2>
+            </div>
+
+            <div class="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+                {
+                    services.map((service) => (
+                        <article class="group rounded-[1.75rem] border border-slate-200 bg-slate-950 p-6 text-white shadow-xl shadow-slate-950/15 transition hover:-translate-y-1 hover:bg-slate-900">
+                            <h3 class="text-xl font-semibold text-cyan-300">
+                                {service.title}
+                            </h3>
+                            <p class="mt-3 text-sm leading-7 text-slate-300">
+                                {service.text}
+                            </p>
+                        </article>
+                    ))
+                }
+            </div>
+        </div>
+    </div>
+</section>

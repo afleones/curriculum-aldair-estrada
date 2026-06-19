@@ -1,0 +1,36 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    ratio?: string;
+    class?: string;
+}
+const {
+    ratio = "16/9",
+    class: className = "",
+    ...rest
+} = Astro.props as Props & Record<string, any>;
+const [w, h] = ratio.split("/").map(Number);
+const aspect =
+    Number.isFinite(w) && Number.isFinite(h) ? `${(h / w) * 100}%` : undefined;
+---
+
+<div
+    data-slot="aspect-ratio"
+    class={cn(className)}
+    style={aspect ? `--aspect-ratio:${aspect}` : undefined}
+    {...rest}
+>
+    <div
+        style="position:relative;width:100%;padding-bottom:var(--aspect-ratio,56.25%);"
+    >
+        <div style="position:absolute;inset:0;">
+            <slot />
+        </div>
+    </div>
+</div>

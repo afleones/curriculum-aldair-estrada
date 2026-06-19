@@ -1,0 +1,29 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    class?: string;
+    containerClass?: string;
+}
+const {
+    class: className = "",
+    containerClass = "",
+    ...rest
+} = Astro.props as Props & Record<string, any>;
+---
+
+<div
+    data-slot="input-otp"
+    class={cn(
+        "flex items-center gap-2 has-disabled:opacity-50",
+        containerClass,
+    )}
+    {...rest}
+>
+    <slot />
+</div>

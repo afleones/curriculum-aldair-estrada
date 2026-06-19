@@ -1,0 +1,20 @@
+---
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+function cn(...inputs: ClassValue[]) {
+    return twMerge(clsx(inputs));
+}
+
+interface Props {
+    class?: string;
+}
+const { class: className = "", ...rest } = Astro.props as Props &
+    Record<string, any>;
+---
+
+<div data-slot="carousel" class={cn(className)} {...rest}>
+    <div data-slot="carousel-content"><slot name="content" /></div>
+    <div data-slot="carousel-prev"><slot name="prev" /></div>
+    <div data-slot="carousel-next"><slot name="next" /></div>
+</div>
