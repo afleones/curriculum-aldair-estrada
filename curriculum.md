@@ -324,46 +324,46 @@ Las experiencias están ordenadas cronológicamente por fecha de inicio, de la m
 
 ### Trabajo Seguro en Alturas
 
-- Coordinador de Trabajo Seguro en Alturas (80h)
-- Trabajo Seguro en Alturas Avanzado (40h)
-- Reentrenamiento Trabajo Seguro en Alturas (20h)
-- Actualización de Coordinadores para Trabajo en Alturas (16h)
-- Administrativo para Jefes de Trabajo Seguro en Alturas (10h)
+- Actualización de Coordinadores para Trabajo en Alturas (Resolución 4272 del 2021)
+- Coordinador de Trabajo Seguro en Alturas (Resolución 1409 del 2012)
+- Rescatista Vertical de Trabajo Seguro en Alturas (Resolución 4272 del 2021)
+- Administrativo para Jefes de Trabajo Seguro en Alturas (Resolución 4272 del 2021)
 
 ### Seguridad y Emergencias
 
-- Seguridad en Espacios Confinados (8h)
-- Primeros Auxilios Avanzados (20h)
-- Primeros Auxilios ARL Sura
-- Acciones Básicas para la Atención de Personas con Afectación de la Salud (40h)
+- Seguridad en Espacios Confinados (Resolución 0491 del 2020)
+- Primeros Auxilios Básicos (ARL Positiva Educa)
+- Primeros Auxilios Psicológicos (ARL Positiva Educa)
+- Curso de Primeros Auxilios Avanzados (Cruz Roja Seccional Atlántico)
+- Acciones Básicas para la Atención de una Persona con Afectación de la Salud SENA (Virtual)
+- Brigadista, Gestión Empresarial y de las Personas (ARL Positiva Educa)
 
 ### Gestión SST
 
-- Sistema de Gestión de Seguridad y Salud en el Trabajo (50h)
-- Implementación del SG-SST
-- Actualización del SG-SST
-- Básico de Salud Ocupacional
-- Identificación de Peligros y Valoración de Riesgos
-- Investigación de Accidentes Laborales
-- Supervisión y Gestión de Residuos Peligrosos (RESPEL)
+- COPASST – Comité Paritario de SST (ARL Positiva Educa)
+- Sistema de Gestión de Seguridad y Salud en el Trabajo SENA (Virtual) 50 horas
+- Implementación del Sistema de Gestión de Seguridad y Salud en el Trabajo SENA 50 horas
+- Básico de Salud Ocupacional SENA 40 horas
+- Principios para la Identificación de Peligros y Valoración de Riesgos en Labores Mineras Bajo Tierra SENA 40 horas
+- Desarrollo de Acciones Encaminadas a la Bioseguridad (SENA 40 horas)
+- Sistema de Seguridad Social Integral en Colombia (SENA 40 horas)
+- Descripción de Peligros Según el Sistema Globalmente Armonizado (SENA 40 horas)
 
 ### Calidad e ISO
 
-- Auditoría Interna ISO 9001:2015
-- Evaluación y Mejora ISO 9001:2015
-- Documentación de Sistemas de Gestión ISO 9001:2015
+- Desarrollo de Auditorías Internas a Sistemas de Gestión (SENA 50 horas)
+- Documentación de un Sistema de Gestión de la Calidad ISO 9001 del 2015 (SENA 50 horas)
+- Auditoría Interna de un Sistema de Gestión de la Calidad ISO 9001 del 2015 (SENA 50 horas)
 
 ### Medio Ambiente
 
-- Derecho Ambiental
-- Operación de Sistemas de Potabilización de Agua
-- Gestión de Residuos Peligrosos
+- Supervisión y Gestión de Residuos Peligrosos (SENA 40 horas)
+- Operación de Sistemas de Potabilización de Agua (SENA 40 horas)
 
 ### Educación y Docencia
 
-- Docencia Universitaria
-- Formación Profesional Integral por Competencias
-- Formación en Ambientes Virtuales de Aprendizaje
+- Fundamentación de la Formación Profesional Integral con Base a las Competencias (SENA 60 horas)
+- Formación en Ambientes Virtuales de Aprendizaje (SENA 40 horas)
 
 ---
 
@@ -383,15 +383,15 @@ Las experiencias están ordenadas cronológicamente por fecha de inicio, de la m
 
 | Nombre | Cargo | Empresa | Teléfono |
 |---|---|---|---|
-| Milena Rua | Coordinadora de Seguridad y Salud en el Trabajo | Interaseo S.A.S E.S.P. | 3156163136 |
-| Jheiner Barrios | Asistente de Coordinación Académica | System Center | 3043492427 |
+| Milena Rua | Jefa SST | Interaseo S.A.S E.S.P. | 3156163136 |
+| Juan Carlos Barranco | Instructor | SENA | 3022208268 |
 
 ### Referencias Personales
 
 | Nombre | Cargo | Teléfono |
 |---|---|---|
-| Wilmaris Ortiz Martínez | Asistente Administrativo | 3015569208 |
-| Maida Luz Estrada Martínez | Docente Primera Infancia | 3003826359 |
+| Karolay Mancilla Estrada | Comunicadora Social y Periodista | 306358387 |
+| Xiomara Monrroy Martinez | Coordinadora SST | 3232964766 |
 
 ---
 
