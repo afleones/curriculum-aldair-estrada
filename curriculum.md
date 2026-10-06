@@ -1,307 +1,398 @@
-# ALDAIR ENRIQUE ESTRADA MARTÍNEZ
-
-## Cargo Profesional
-
-**Administrador de la Seguridad y Salud en el Trabajo (SST)**
+# HOJA DE VIDA
 
 ---
 
-# Información de Contacto
+## DATOS PERSONALES
 
-* 📞 Teléfono: 3015939752
-* 📧 Correo: [aldoestrada111@gmail.com](mailto:aldoestrada111@gmail.com)
-* 📍 Dirección: Calle 111 # 14-10
-* 🆔 Documento: 1004278165
-
----
-
-# Perfil Profesional
-
-Profesional en Administración de la Seguridad y Salud en el Trabajo con experiencia en los sectores de construcción, servicios públicos, industria, educación y consultoría SST. Especializado en coordinación de trabajos en alturas y manejo de espacios confinados.
-
-Cuenta con experiencia en implementación de Sistemas de Gestión de Seguridad y Salud en el Trabajo (SG-SST), inspecciones de seguridad, gestión de riesgos laborales, capacitación de personal, investigación de incidentes y cumplimiento de normativas nacionales e internacionales.
-
-Comprometido con la creación de ambientes laborales seguros, la prevención de accidentes y la mejora continua de los sistemas de gestión bajo estándares ISO.
+| Campo | Información |
+|---|---|
+| **Nombre completo** | Aldair Enrique Estrada Martínez |
+| **Cargo / Título** | Administrador SST |
+| **Teléfono** | 301 593 9752 |
+| **Correo electrónico** | aldoestrada111@gmail.com |
+| **Ciudad** | Barranquilla, Colombia |
 
 ---
 
-# Habilidades
+## PERFIL PROFESIONAL
 
-* Gestión de riesgos laborales
-* Gestión documental
-* Capacitación y formación en SST
-* Manejo de personal
-* Implementación de SG-SST
-* Gestión de EPP
-* Elaboración de permisos de trabajo
-* Investigación de incidentes y accidentes
-* Inspecciones de seguridad
-* Auditorías internas
-* Coordinación de trabajo seguro en alturas
-* Manejo de espacios confinados
+Profesional en Administración de la Seguridad y Salud en el Trabajo con experiencia en los sectores de construcción, servicios públicos, industria, educación y consultoría SST.
+
+Especializado en coordinación de trabajos en alturas y manejo de espacios confinados, con amplia trayectoria en implementación de Sistemas de Gestión de Seguridad y Salud en el Trabajo (SG-SST).
+
+Comprometido con la creación de ambientes laborales seguros, la prevención de accidentes y la mejora continua de los sistemas de gestión bajo estándares ISO 9001, 14001 y 45001.
+
+**Sectores de experiencia:** Construcción · Servicios Públicos · Industria · Educación · Consultoría
 
 ---
 
-# Competencias
+## LICENCIA NACIONAL SST
 
-* Implementación de normativas nacionales e internacionales en SST
-* Inspecciones de seguridad y gestión de EPP
-* Análisis de riesgos y permisos de trabajo
-* Investigación de incidentes y accidentes laborales
-* Diseño e implementación de Sistemas Integrados de Gestión
-* Cumplimiento legal en SST
-* Gestión de indicadores de seguridad
-* Formación y entrenamiento de personal
+| Campo | Información |
+|---|---|
+| **Tipo** | Licencia para la Prestación de Servicios en SST |
+| **Resolución** | Resolución 988 de 2024 |
+| **Expedida por** | Secretaría Distrital de Salud de Barranquilla |
+| **Cobertura** | Nacional |
+| **Vigencia** | 10 años |
 
----
+**Áreas autorizadas de ejercicio:**
 
-# Experiencia Laboral
-
-## Docente de Seguridad y Salud en el Trabajo
-
-### Instituto System Center
-
-**Ubicación:** Barranquilla, Atlántico
-
-**Periodo:** Agosto 2021 – Actualidad
-
-### Funciones
-
-* Dictar cátedras relacionadas con Seguridad y Salud en el Trabajo.
-* Formación en normativa legal vigente.
-* Capacitación sobre identificación de peligros y valoración de riesgos.
-* Formación en manejo de residuos sólidos.
-* Capacitación en tareas de alto riesgo.
-* Elaboración y socialización de planes de emergencia.
+- Higiene Industrial
+- Seguridad Industrial
+- Investigación de Accidentes de Trabajo
+- Investigación de Enfermedades Laborales
+- Capacitación SST
+- Diseño e implementación SG-SST
+- Administración de Sistemas SST
+- Ejecución de Sistemas SST
 
 ---
 
-## Auxiliar de Seguridad y Salud en el Trabajo
+## EDUCACIÓN
 
-### Aceites S.A.
+### Universidad del Norte — EN CURSO
 
-**Ubicación:** El Retén, Magdalena
-
-**Periodo:** Octubre 2020 – Julio 2021
-
-### Funciones
-
-* Apoyo en el diseño e implementación de Sistemas Integrados de Gestión.
-* Aplicación de requisitos legales nacionales en SST.
-* Apoyo al cumplimiento de normas ISO 9001, ISO 14001 e ISO 45001.
-* Seguimiento de programas de prevención y control de riesgos.
-* Apoyo a auditorías internas.
+**Título:** Magíster en la Educación  
+**Estado:** En curso  
+**Inicio:** 2025  
+**Lugar:** Barranquilla – Atlántico
 
 ---
 
-## Inspector SISO de Interventoría
+### Universidad del Magdalena
 
-### Consorcio Intersocial
-
-**Ubicación:** Aracataca, Magdalena
-
-**Periodo:** Julio 2020 – Agosto 2020
-
-### Funciones
-
-* Supervisión de Sistemas Integrados de Gestión.
-* Verificación de cumplimiento legal en SST.
-* Seguimiento a requisitos de calidad, medio ambiente y seguridad.
-* Aplicación de normativa legal colombiana en SST.
-* Verificación de cumplimiento de normas ISO.
-
-### Normativas Aplicadas
-
-* Ley 9 de 1979
-* Resolución 2400 de 1979
-* Ley 100 de 1993
-* Decreto 776 de 2002
-* Resolución 1401 de 2007
-* GTC 45 de 2012
-* Ley 1562 de 2012
-* Decreto 1072 de 2015
-* Resolución 0312 de 2019
-* ISO 9001:2015
-* ISO 14001:2015
-* ISO 45001:2018
+**Título:** Profesional en Administración de la Seguridad y Salud en el Trabajo  
+**Estado:** Graduado  
+**Fecha de grado:** 23 de agosto de 2024  
+**Lugar:** Modalidad virtual
 
 ---
 
-## Aprendiz Productivo de Sistemas Integrados
+### SENA Colomboalemán
 
-### Interaseo S.A.S E.S.P.
-
-**Ubicación:** Soledad, Atlántico
-
-**Periodo:** Julio 2019 – Diciembre 2019
-
-### Funciones
-
-* Inspecciones preoperacionales.
-* Entrega y control de EPP.
-* Capacitaciones de seguridad y medio ambiente.
-* Elaboración de permisos de trabajo.
-* Análisis de trabajo seguro.
-* Investigación de incidentes y accidentes.
-* Apoyo a la implementación del SG-SST.
-* Supervisión de operaciones en municipios del Atlántico.
+**Título:** Tecnólogo en Gestión Integrada de la Calidad, Medio Ambiente, Seguridad y Salud Ocupacional  
+**Estado:** Graduado  
+**Fecha de grado:** 26 de noviembre de 2020  
+**Lugar:** Barranquilla – Atlántico
 
 ---
 
-## Inspector SST
+### Corporación Técnica del Norte
 
-### Díaz Santana Construcciones S.A.S.
-
-**Ubicación:** Aracataca, Magdalena
-
-**Periodo:** Mayo 2018 – Septiembre 2018
-
-### Funciones
-
-* Inspecciones preoperacionales.
-* Control de extintores, botiquines y equipos de emergencia.
-* Gestión y entrega de EPP.
-* Capacitaciones de seguridad.
-* Permisos de trabajo.
-* Investigación de incidentes.
-* Implementación del SG-SST.
+**Título:** Técnico Laboral en Seguridad Ocupacional  
+**Estado:** Graduado  
+**Fecha de grado:** 07 de julio de 2018  
+**Lugar:** Fundación – Magdalena
 
 ---
 
-# Formación Académica
+### SENA Bogotá
 
-## Administrador de la Seguridad y Salud en el Trabajo
-
-**Universidad del Magdalena**
-
-* Graduado: Agosto 2024
-
----
-
-## Tecnólogo en Gestión Integrada de la Calidad, Medio Ambiente, Seguridad y Salud Ocupacional
-
-**SENA**
-
-* Graduado: Noviembre 2020
+**Título:** Orientar Formación Presencial de Acuerdo con Procedimientos Técnicos y Normativa — Nivel Intermedio  
+**Estado:** Graduado  
+**Fecha de grado:** 22 de julio de 2026  
+**Lugar:** Bogotá – Colombia
 
 ---
 
-## Técnico en Seguridad Ocupacional
+## EXPERIENCIA LABORAL
 
-**Corporación Técnica del Norte**
-
-* Graduado: Julio 2018
+Las experiencias están ordenadas cronológicamente por fecha de inicio, de la más antigua a la más reciente.
 
 ---
 
-## Bachiller Académico
+### 1. Díaz Santana Construcciones S.A.S.
 
-**Institución Educativa Distrital Juan Acosta Solera**
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Aracataca – Magdalena |
+| **Cargo** | Inspector SST |
+| **Jefe inmediato** | Catalina Escorcia |
+| **Teléfono** | 3012460489 |
+| **Período** | 26 de mayo de 2018 – 30 de septiembre de 2018 |
 
-* Graduado: Diciembre 2015
+**Funciones:**
 
----
-
-# Licencias y Certificaciones Profesionales
-
-## Licencia SST
-
-**Licencia para la Prestación de Servicios en Seguridad y Salud en el Trabajo**
-
-* Resolución: 988 de 2024
-* Expedida por: Secretaría Distrital de Salud de Barranquilla
-* Vigencia: 10 años
-* Cobertura: Nacional
-
-### Áreas autorizadas
-
-* Higiene Industrial
-* Seguridad Industrial
-* Investigación de Accidentes de Trabajo
-* Investigación de Enfermedades Laborales
-* Capacitación SST
-* Diseño e implementación SG-SST
-* Administración de Sistemas SST
-* Ejecución de Sistemas SST
+- Realizar inspecciones pre-operacionales (extintores, camillas de emergencias, botiquines, EPP, herramientas manuales, equipos).
+- Entrega de EPP.
+- Realizar capacitaciones, charlas de seguridad y medio ambiente de 5 minutos.
+- Realizar permisos de trabajos y análisis de trabajo seguro.
+- Acompañamiento a las investigaciones de incidentes y accidentes de trabajo.
+- Apoyo a la implementación del SIG-SST.
 
 ---
 
-# Cursos y Diplomados Destacados
+### 2. Interaseo S.A.S. E.S.P.
 
-## Trabajo Seguro en Alturas
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Salgar – Atlántico |
+| **Cargo** | Aprendiz Productivo de Sistemas Integrados |
+| **Jefe inmediato** | Milena Rua |
+| **Teléfono** | 3156163613 |
+| **Período** | 11 de julio de 2019 – 11 de diciembre de 2019 |
 
-* Coordinador de Trabajo Seguro en Alturas (80 horas)
-* Trabajo Seguro en Alturas Avanzado (40 horas)
-* Reentrenamiento Trabajo Seguro en Alturas (20 horas)
-* Actualización de Coordinadores para Trabajo en Alturas (16 horas)
-* Administrativo para Jefes de Trabajo Seguro en Alturas (10 horas)
+**Funciones:**
 
----
-
-## Seguridad y Emergencias
-
-* Seguridad en Espacios Confinados (8 horas)
-* Primeros Auxilios Avanzados (20 horas)
-* Primeros Auxilios ARL Sura
-* Acciones Básicas para la Atención de Personas con Afectación de la Salud (40 horas)
-
----
-
-## Gestión SST
-
-* Sistema de Gestión de Seguridad y Salud en el Trabajo (50 horas)
-* Implementación del SG-SST
-* Actualización del SG-SST
-* Básico de Salud Ocupacional
-* Identificación de Peligros y Valoración de Riesgos
-* Investigación de Accidentes Laborales
-* Supervisión y Gestión de Residuos Peligrosos (RESPEL)
+- Realizar inspecciones pre-operacionales (extintores, camillas de emergencias, botiquines, equipos, EPP, herramientas manuales, equipos).
+- Entrega de EPP.
+- Realizar capacitaciones, charlas de seguridad y medio ambiente de 5 minutos.
+- Realizar permisos de trabajos y análisis de trabajo seguro.
+- Acompañamiento a las investigaciones de incidentes y accidentes de trabajo.
+- Apoyo a la implementación del SG-SST.
+- Apoyar los temas policíclicos del Atlántico, supervisando cada uno de los procedimientos y programas sugeridos por la empresa INTERASEO del Sistema Integrado de Gestión (Calidad, Medio Ambiente, Seguridad y Salud en el Trabajo).
 
 ---
 
-## Calidad e ISO
+### 3. Consorcio InterSocial
 
-* Auditoría Interna ISO 9001:2015
-* Evaluación y Mejora ISO 9001:2015
-* Documentación de Sistemas de Gestión ISO 9001:2015
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Aracataca – Magdalena |
+| **Cargo** | Inspector SISO de Interventoría |
+| **Jefe inmediato** | Mauricio López |
+| **Teléfono** | 3122922523 |
+| **Período** | 06 de julio de 2020 – 14 de agosto de 2020 |
 
----
+**Funciones:**
 
-## Medio Ambiente
+- Supervisar el correcto diseño e implementación de los Sistemas Integrados de Gestión (Calidad, Medio Ambiente, Seguridad y Salud en el Trabajo), de acuerdo a la normativa legal vigente nacional.
 
-* Derecho Ambiental
-* Operación de Sistemas de Potabilización de Agua
-* Gestión de Residuos Peligrosos
+**Normativas nacionales aplicadas:** Ley 9 de 1979, Resolución 2400 de 1979, Ley 100 de 1993, Decreto 1072 de 2015, Resolución 1401 del 2007, Decreto 476 del 2002, GTC-45 del 2012, Ley 152 de 2012, Resolución 0312 del 2019.
 
----
-
-## Educación y Docencia
-
-* Docencia Universitaria
-* Formación Profesional Integral por Competencias
-* Formación en Ambientes Virtuales de Aprendizaje
+**Normas internacionales:** ISO 9001 del 2015, ISO 14001 del 2015, ISO 45001 del 2018.
 
 ---
 
-# Reconocimientos
+### 4. Aceites S.A.
 
-* Aprendiz Investigador SENA
-* Estudiante Investigador REDCOLSI Nodo Atlántico
-* Mención Honorífica por Rendimiento Académico
-* Licencia Profesional SST vigente
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Retén – Magdalena |
+| **Cargo** | Auxiliar de Seguridad y Salud en el Trabajo |
+| **Jefe inmediato** | Braulio López |
+| **Teléfono** | 3103704424 |
+| **Período** | 05 de octubre de 2020 – 16 de julio de 2021 |
+
+**Funciones:**
+
+- Apoyo al diseño e implementación de los Sistemas Integrados de Gestión (Calidad, Medio Ambiente, Seguridad y Salud en el Trabajo), de acuerdo a la normativa legal vigente nacional.
+
+**Normativas nacionales aplicadas:** Ley 9 de 1979, Resolución 2400 de 1979, Ley 100 de 1993, Decreto 776 del 2002, Resolución 1401 del 2007, GTC-45 del 2002, Ley 152 de 2012, Decreto 1072 del 2015, Resolución 0312 del 2019.
+
+**Normas internacionales:** ISO 9001 del 2015, ISO 14001 del 2015, ISO 45001 del 2018.
 
 ---
 
-# Referencias Laborales
+### 5. Consultorías y Asesorías SIG
 
-## Milena Rua
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Barranquilla – Atlántico |
+| **Cargo** | Tecnólogo en Gestión Integrada de la Calidad, Medio Ambiente, Seguridad y Salud Ocupacional |
+| **Jefe inmediato** | Fernando Martínez |
+| **Teléfono** | 3002399316 |
+| **Período** | 02 de febrero de 2021 – 30 de abril de 2022 |
 
-Coordinadora de Seguridad y Salud en el Trabajo
-Interaseo S.A.S E.S.P.
-Teléfono: 3156163136
+**Funciones:**
 
-## Jheiner Barrios
+- Asesorar, acompañar y brindar soporte técnico en el diseño, implementación, mantenimiento, seguimiento y mejora continua de los Sistemas Integrados de Gestión (SIG), correspondientes a los componentes de Calidad, Medio Ambiente y Seguridad y Salud en el Trabajo (SST), de acuerdo con la normativa legal vigente aplicable a cada organización y los requisitos establecidos en las normas nacionales e internacionales.
 
-Asistente de Coordinación Académica
-System Center
-Teléfono: 3043492427
+---
+
+### 6. Corporación Técnica del Norte (COTECNOR)
+
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Fundación – Magdalena |
+| **Cargo** | Docente de Seguridad y Salud en el Trabajo |
+| **Jefe inmediato** | Manuel Santodomingo Pereira |
+| **Teléfono** | 3005220523 |
+| **Período** | 01 de mayo de 2022 – 30 de noviembre de 2022 |
+
+**Funciones:**
+
+- Desarrollar procesos de formación, capacitación y orientación académica en el área de Seguridad y Salud en el Trabajo (SST), mediante la planeación, preparación y desarrollo de cátedras teórico-prácticas orientadas al fortalecimiento de las competencias técnicas, normativas y profesionales de los estudiantes.
+
+---
+
+### 7. Instituto Centro de Sistemas System Center
+
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Barranquilla – Atlántico |
+| **Cargo** | Docente de Seguridad y Salud en el Trabajo |
+| **Jefe inmediato** | Lucy Villanueva Reyes |
+| **Teléfono** | 3006785722 |
+| **Período** | 29 de agosto de 2022 – 03 de agosto de 2024 |
+
+**Funciones:**
+
+- Desarrollar procesos de formación, capacitación y orientación académica en el área de Seguridad y Salud en el Trabajo (SST), mediante la planeación, preparación y desarrollo de cátedras teórico-prácticas orientadas al fortalecimiento de las competencias técnicas, normativas y profesionales de los estudiantes.
+
+---
+
+### 8. Politécnico Superior Latinoamericano
+
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Barranquilla – Atlántico |
+| **Cargo** | Docente de Seguridad y Salud en el Trabajo |
+| **Jefe inmediata** | Cindy Castillo Charry |
+| **Teléfono** | 3004522339 |
+| **Período** | 11 de abril de 2023 – 18 de agosto de 2023 |
+
+**Funciones:**
+
+- Desarrollar procesos de formación, capacitación y orientación académica en el área de Seguridad y Salud en el Trabajo (SST), mediante la planeación, preparación y desarrollo de cátedras teórico-prácticas orientadas al fortalecimiento de las competencias técnicas, normativas y profesionales de los estudiantes.
+
+---
+
+### 9. JC Soluciones de Infraestructura
+
+| Campo | Detalle |
+|---|---|
+| **Ciudad** | Barranquilla – Atlántico |
+| **Cargo** | Supervisor HSEQ |
+| **Jefe inmediata** | Ana Marcela Núñez Pérez |
+| **Teléfono** | 3216991412 |
+| **Período** | 12 de agosto de 2025 – 11 de noviembre de 2025 |
+
+**Funciones:**
+
+- Velar y supervisar que las tareas a ejecutar en el desarrollo de los servicios se realicen cumpliendo con los estándares exigidos en HSE por JC, el cliente y la normatividad legal colombiana, garantizando por parte de los trabajadores el entendimiento y buen diligenciamiento del ASST (Análisis de Seguridad y Salud en el Trabajo), permisos de trabajo, preoperacionales y otros documentos que se requieran, garantizando la disponibilidad de formatos en los lugares de trabajo y posterior archivo magnético en la carpeta correspondiente en el Drive HSEQ.
+- Velar y supervisar el cumplimiento de los estándares de orden y aseo, señalizaciones, clasificación en la fuente y disposición final de los residuos en las áreas de trabajo, de acuerdo con los procedimientos y normas de JC, del cliente y la normatividad legal vigente.
+- Realizar inspecciones continuas a los lugares de ejecución de los servicios y tomar los controles y mejoras inmediatas o planeadas necesarias.
+- Garantizar que las FDS (Fichas de Datos de Seguridad) y los procedimientos operativos sean de conocimiento de los trabajadores y permanezcan en los lugares de trabajo, de acuerdo con el desarrollo de las obras.
+- Instruir a los trabajadores en los temas de interés de HSE (Seguridad, Seguridad y Salud en el Trabajo y Ambiente) requeridos por JC y el cliente (normas, procedimientos, reglamentos y actualizaciones de las mismas) y velar por el cumplimiento de estos.
+- Ejecutar las charlas HSE, inspecciones de seguridad y ambientales y observaciones de tareas establecidas en el cronograma o informe de precontactos, haciendo las correcciones y cierre de hallazgos por mejorar y finalmente realizando el archivo magnético de las evidencias en la carpeta correspondiente en el Drive HSEQ.
+- Contribuir con la implementación de todos los programas de gestión HSE establecidos por JC, garantizando el cumplimiento de las actividades y la cobertura del programa sobre todo el personal del contrato/proyecto.
+- Participar en el programa de procesos conductuales PPABC Líderes 1A, con la ejecución de observación de observadores de acuerdo con el cronograma establecido y realizar las correcciones necesarias de acuerdo con los hallazgos.
+- Realizar el reporte inmediato de eventos HSE no deseados, actos y condiciones inseguras y velar porque el personal también lo realice, garantizando que se tomen las medidas correctivas de manera oportuna y eficaz.
+- Divulgar a todo el personal del contrato/proyecto los Ocurrió Así, Boletines HSEQ y demás información HSEQ que se le solicite compartir.
+- Participar en el análisis de causas, la determinación de acciones correctivas y la implementación eficaz de las mismas, de todos los eventos, no conformidades, quejas, reclamos y sugerencias en materia de HSE reportados interna o externamente, considerados de nivel alto y medio, de acuerdo con los procedimientos establecidos por JC y por el cliente.
+
+---
+
+## HABILIDADES TÉCNICAS
+
+- Gestión de riesgos laborales
+- Gestión documental
+- Capacitación en SST
+- Manejo de personal
+- Implementación SG-SST
+- Gestión de EPP
+- Permisos de trabajo
+- Investigación de incidentes
+- Inspecciones de seguridad
+- Auditorías internas
+- Trabajo seguro en alturas
+- Espacios confinados
+
+---
+
+## COMPETENCIAS PROFESIONALES
+
+| Competencia | Nivel |
+|---|---|
+| Normativas SST — Implementación de normativas nacionales e internacionales | 95% |
+| Cumplimiento Legal — Cumplimiento legal en SST y seguimiento a requisitos normativos | 93% |
+| Inspecciones y EPP — Inspecciones de seguridad y gestión de EPP | 92% |
+| Análisis de Riesgos — Análisis de riesgos y elaboración de permisos de trabajo | 90% |
+| Investigación de Incidentes — Investigación bajo metodologías validadas | 88% |
+| Sistemas Integrados — Diseño e implementación de SIG | 85% |
+| Indicadores SST — Gestión y seguimiento de indicadores de seguridad y salud | 82% |
+| Formación de Personal — Formación y entrenamiento en SST y tareas de alto riesgo | 96% |
+
+**Normativas de referencia:** Decreto 1072/2015, Resolución 0312/2019, GTC 45:2012, ISO 45001:2018, ISO 9001:2015, ISO 14001:2015, Ley 1562/2012.
+
+---
+
+## ÁREAS DE ESPECIALIZACIÓN
+
+| Área | Descripción |
+|---|---|
+| Coordinación en Alturas | Coordinador certificado para trabajo seguro en alturas — 80+ horas de formación |
+| Espacios Confinados | Manejo y supervisión de operaciones en espacios confinados |
+| SG-SST | Diseño e implementación de Sistemas de Gestión de SST bajo Decreto 1072 |
+| Auditorías ISO | Auditorías internas bajo normas ISO 9001, 14001 y 45001 |
+
+---
+
+## CURSOS Y DIPLOMADOS
+
+### Trabajo Seguro en Alturas
+
+- Coordinador de Trabajo Seguro en Alturas (80h)
+- Trabajo Seguro en Alturas Avanzado (40h)
+- Reentrenamiento Trabajo Seguro en Alturas (20h)
+- Actualización de Coordinadores para Trabajo en Alturas (16h)
+- Administrativo para Jefes de Trabajo Seguro en Alturas (10h)
+
+### Seguridad y Emergencias
+
+- Seguridad en Espacios Confinados (8h)
+- Primeros Auxilios Avanzados (20h)
+- Primeros Auxilios ARL Sura
+- Acciones Básicas para la Atención de Personas con Afectación de la Salud (40h)
+
+### Gestión SST
+
+- Sistema de Gestión de Seguridad y Salud en el Trabajo (50h)
+- Implementación del SG-SST
+- Actualización del SG-SST
+- Básico de Salud Ocupacional
+- Identificación de Peligros y Valoración de Riesgos
+- Investigación de Accidentes Laborales
+- Supervisión y Gestión de Residuos Peligrosos (RESPEL)
+
+### Calidad e ISO
+
+- Auditoría Interna ISO 9001:2015
+- Evaluación y Mejora ISO 9001:2015
+- Documentación de Sistemas de Gestión ISO 9001:2015
+
+### Medio Ambiente
+
+- Derecho Ambiental
+- Operación de Sistemas de Potabilización de Agua
+- Gestión de Residuos Peligrosos
+
+### Educación y Docencia
+
+- Docencia Universitaria
+- Formación Profesional Integral por Competencias
+- Formación en Ambientes Virtuales de Aprendizaje
+
+---
+
+## PREMIOS Y RECONOCIMIENTOS
+
+| Reconocimiento | Descripción |
+|---|---|
+| Aprendiz Investigador SENA | Reconocimiento por participación destacada en proyectos de investigación aplicada en el SENA. |
+| Estudiante Investigador REDCOLSI | Participación en la Red Colombiana de Semilleros de Investigación (Nodo Atlántico). |
+| Mención Honorífica Académica | Reconocimiento otorgado por alto rendimiento y excelencia académica. |
+
+---
+
+## REFERENCIAS
+
+### Referencias Laborales
+
+| Nombre | Cargo | Empresa | Teléfono |
+|---|---|---|---|
+| Milena Rua | Coordinadora de Seguridad y Salud en el Trabajo | Interaseo S.A.S E.S.P. | 3156163136 |
+| Jheiner Barrios | Asistente de Coordinación Académica | System Center | 3043492427 |
+
+### Referencias Personales
+
+| Nombre | Cargo | Teléfono |
+|---|---|---|
+| Wilmaris Ortiz Martínez | Asistente Administrativo | 3015569208 |
+| Maida Luz Estrada Martínez | Docente Primera Infancia | 3003826359 |
+
+---
+
+*Aldair Enrique Estrada Martínez — aldoestrada111@gmail.com — 301 593 9752 — Barranquilla, Colombia*

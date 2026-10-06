@@ -7,70 +7,106 @@ const t = useTranslations(lang);
 const educacionData = {
     es: [
         {
-            titulo: "Administrador de la Seguridad y Salud en el Trabajo",
-            institucion: "Universidad del Magdalena",
-            fecha: "Agosto 2024",
+            titulo: "Magíster en la Educación",
+            institucion: "Universidad del Norte",
+            fecha: "2025",
+            estado: "En curso",
+            lugar: "Barranquilla – Atlántico",
             icon: "🎓",
             color: "from-cyan-500 to-cyan-400",
-            destacado: true
+            enCurso: true
+        },
+        {
+            titulo: "Profesional en Administración de la Seguridad y Salud en el Trabajo",
+            institucion: "Universidad del Magdalena",
+            fecha: "23 de agosto de 2024",
+            estado: "Graduado",
+            lugar: "Modalidad virtual",
+            icon: "🏅",
+            color: "from-emerald-500 to-emerald-400",
+            enCurso: false
         },
         {
             titulo: "Tecnólogo en Gestión Integrada de la Calidad, Medio Ambiente, Seguridad y Salud Ocupacional",
-            institucion: "SENA",
-            fecha: "Noviembre 2020",
-            icon: "🏅",
-            color: "from-emerald-500 to-emerald-400",
-            destacado: true
-        },
-        {
-            titulo: "Técnico en Seguridad Ocupacional",
-            institucion: "Corporación Técnica del Norte",
-            fecha: "Julio 2018",
+            institucion: "SENA Colomboalemán",
+            fecha: "26 de noviembre de 2020",
+            estado: "Graduado",
+            lugar: "Barranquilla – Atlántico",
             icon: "📜",
             color: "from-amber-500 to-amber-400",
-            destacado: true
+            enCurso: false
         },
         {
-            titulo: "Bachiller Académico",
-            institucion: "Institución Educativa Distrital Juan Acosta Solera",
-            fecha: "Diciembre 2015",
+            titulo: "Técnico Laboral en Seguridad Ocupacional",
+            institucion: "Corporación Técnica del Norte",
+            fecha: "07 de julio de 2018",
+            estado: "Graduado",
+            lugar: "Fundación – Magdalena",
             icon: "🏫",
-            color: "from-slate-400 to-slate-300",
-            destacado: true
+            color: "from-slate-500 to-slate-400",
+            enCurso: false
+        },
+        {
+            titulo: "Orientar Formación Presencial de Acuerdo con Procedimientos Técnicos y Normativa — Nivel Intermedio",
+            institucion: "SENA Bogotá",
+            fecha: "22 de julio de 2026",
+            estado: "Graduado",
+            lugar: "Bogotá – Colombia",
+            icon: "🎖️",
+            color: "from-violet-500 to-violet-400",
+            enCurso: false
         }
     ],
     en: [
         {
-            titulo: "Occupational Health and Safety Administrator",
-            institucion: "Universidad del Magdalena",
-            fecha: "August 2024",
+            titulo: "Master's in Education",
+            institucion: "Universidad del Norte",
+            fecha: "2025",
+            estado: "In progress",
+            lugar: "Barranquilla – Atlántico",
             icon: "🎓",
             color: "from-cyan-500 to-cyan-400",
-            destacado: true
+            enCurso: true
+        },
+        {
+            titulo: "Professional in Occupational Health and Safety Administration",
+            institucion: "Universidad del Magdalena",
+            fecha: "August 23, 2024",
+            estado: "Graduated",
+            lugar: "Virtual",
+            icon: "🏅",
+            color: "from-emerald-500 to-emerald-400",
+            enCurso: false
         },
         {
             titulo: "Technologist in Integrated Quality, Environment, and OHS Management",
-            institucion: "SENA",
-            fecha: "November 2020",
-            icon: "🏅",
-            color: "from-emerald-500 to-emerald-400",
-            destacado: true
-        },
-        {
-            titulo: "Occupational Safety Technician",
-            institucion: "Corporación Técnica del Norte",
-            fecha: "July 2018",
+            institucion: "SENA Colomboalemán",
+            fecha: "November 26, 2020",
+            estado: "Graduated",
+            lugar: "Barranquilla – Atlántico",
             icon: "📜",
             color: "from-amber-500 to-amber-400",
-            destacado: true
+            enCurso: false
         },
         {
-            titulo: "High School Graduate",
-            institucion: "Institución Educativa Distrital Juan Acosta Solera",
-            fecha: "December 2015",
+            titulo: "Labor Technician in Occupational Safety",
+            institucion: "Corporación Técnica del Norte",
+            fecha: "July 7, 2018",
+            estado: "Graduated",
+            lugar: "Fundación – Magdalena",
             icon: "🏫",
-            color: "from-slate-400 to-slate-300",
-            destacado: true
+            color: "from-slate-500 to-slate-400",
+            enCurso: false
+        },
+        {
+            titulo: "Guide In-Person Training According to Technical Procedures and Regulations — Intermediate Level",
+            institucion: "SENA Bogotá",
+            fecha: "July 22, 2026",
+            estado: "Graduated",
+            lugar: "Bogotá – Colombia",
+            icon: "🎖️",
+            color: "from-violet-500 to-violet-400",
+            enCurso: false
         }
     ]
 };
@@ -105,16 +141,22 @@ const educacion = educacionData[lang] || educacionData.es;
                 <div class="absolute top-1/2 left-0 w-[2000px] h-0.5 bg-gradient-to-r from-emerald-400/80 via-cyan-400/50 to-transparent dark:from-emerald-500/80 dark:via-cyan-500/50 -translate-y-1/2 z-0 pointer-events-none"></div>
 
                 {educacion.map((edu, i) => (
-                    <div class="shrink-0 w-[400px] xl:w-[450px] h-full relative group/item">
+                    <div class="shrink-0 w-[420px] xl:w-[470px] h-full relative group/item">
                         
                         <!-- Nodo de la línea de tiempo -->
-                        <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-gradient-to-br from-cyan-500 to-emerald-500 dark:from-cyan-400 dark:to-emerald-400 shadow-[0_0_15px_rgba(34,211,238,0.4)] dark:shadow-[0_0_15px_rgba(34,211,238,0.6)] z-20 ring-4 ring-slate-50 dark:ring-slate-950 transition-transform group-hover/item:scale-125"></div>
+                        <div class={`absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-5 h-5 rounded-full z-20 ring-4 ring-slate-50 dark:ring-slate-950 transition-transform group-hover/item:scale-125 ${edu.enCurso ? 'bg-gradient-to-br from-cyan-400 to-emerald-400 shadow-[0_0_20px_rgba(34,211,238,0.7)] dark:shadow-[0_0_20px_rgba(34,211,238,0.9)]' : 'bg-gradient-to-br from-cyan-500 to-emerald-500 dark:from-cyan-400 dark:to-emerald-400 shadow-[0_0_15px_rgba(34,211,238,0.4)] dark:shadow-[0_0_15px_rgba(34,211,238,0.6)]'}`}></div>
                         
                         <!-- Contenedor de la Card -->
                         <div class={`absolute w-full left-0 flex justify-center ${i % 2 === 0 ? 'bottom-1/2 mb-8' : 'top-1/2 mt-8'}`}>
                             
-                            <div class={`card-hover w-full flex flex-col rounded-3xl border border-slate-200 dark:border-white/10 bg-white/80 dark:bg-slate-900/50 p-6 sm:p-8 backdrop-blur overflow-hidden group-hover:border-cyan-300 dark:group-hover:border-white/20 transition-all max-h-[260px] shadow-sm dark:shadow-none`}>
+                            <div class={`card-hover w-full flex flex-col rounded-3xl border bg-white/80 dark:bg-slate-900/50 p-6 sm:p-8 backdrop-blur overflow-hidden transition-all max-h-[300px] shadow-sm dark:shadow-none relative ${ edu.enCurso ? 'border-cyan-400 dark:border-cyan-500/50 group-hover:border-cyan-400 dark:group-hover:border-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.12)]' : 'border-slate-200 dark:border-white/10 group-hover:border-cyan-300 dark:group-hover:border-white/20' }`}>
                                 
+                                {edu.enCurso && (
+                                    <span class="absolute top-0 right-0 rounded-bl-2xl rounded-tr-3xl bg-gradient-to-r from-cyan-500 to-emerald-500 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-white shadow-lg z-10">
+                                        {lang === 'es' ? 'En Curso' : 'In Progress'}
+                                    </span>
+                                )}
+
                                 <div class={`absolute -right-10 -top-10 h-32 w-32 rounded-full bg-gradient-to-br ${edu.color} opacity-10 blur-2xl transition-all group-hover:opacity-20 group-hover:scale-150`}></div>
                                 
                                 <span class={`flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br ${edu.color} bg-opacity-10 text-2xl shadow-inner border border-slate-100 dark:border-white/5 mb-4`}>
@@ -123,11 +165,15 @@ const educacion = educacionData[lang] || educacionData.es;
                                 
                                 <h3 class="font-bold text-slate-900 dark:text-white text-lg leading-snug mb-2 flex-1">{edu.titulo}</h3>
                                 
-                                <div class="mt-auto pt-4 border-t border-slate-100 dark:border-white/5">
+                                <div class="mt-auto pt-4 border-t border-slate-100 dark:border-white/5 space-y-1.5">
                                     <p class="text-slate-600 dark:text-slate-300 font-medium text-sm">{edu.institucion}</p>
-                                    <p class="text-cyan-600 dark:text-cyan-400 font-mono text-xs mt-1 flex items-center gap-1.5">
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
+                                        <svg class="h-3.5 w-3.5 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                        {edu.lugar}
+                                    </p>
+                                    <p class={`font-mono text-xs flex items-center gap-1.5 ${edu.enCurso ? 'text-cyan-600 dark:text-cyan-400 font-semibold' : 'text-slate-500 dark:text-slate-400'}`}>
                                         <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                                        {lang === 'es' ? 'Graduado:' : 'Graduated:'} {edu.fecha}
+                                        {edu.enCurso ? (lang === 'es' ? 'Inicio:' : 'Started:') : (lang === 'es' ? 'Grado:' : 'Graduated:')} {edu.fecha}
                                     </p>
                                 </div>
                             </div>
@@ -149,13 +195,24 @@ const educacion = educacionData[lang] || educacionData.es;
         <div class="md:hidden mt-8 space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-cyan-400/50 dark:before:via-cyan-500/50 before:to-transparent">
             {educacion.map((edu, i) => (
                 <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 relative z-10 text-cyan-600 dark:text-cyan-400">
+                    <div class={`flex items-center justify-center w-10 h-10 rounded-full border bg-white dark:bg-slate-900 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 relative z-10 ${edu.enCurso ? 'border-cyan-400 dark:border-cyan-500 text-cyan-500 dark:text-cyan-400' : 'border-slate-200 dark:border-white/10 text-cyan-600 dark:text-cyan-400'}`}>
                         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><circle cx="10" cy="10" r="5" /></svg>
                     </div>
-                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-5 rounded-2xl border border-slate-200 dark:border-white/10 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm relative shadow-sm dark:shadow-xl">
-                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1">{edu.titulo}</h3>
-                        <p class="text-cyan-600 dark:text-cyan-400 font-semibold text-sm mb-2">{edu.institucion}</p>
-                        <span class="text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-white/5 px-2 py-1 rounded inline-block">{edu.fecha}</span>
+                    <div class={`w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-5 rounded-2xl border backdrop-blur-sm relative shadow-sm dark:shadow-xl ${edu.enCurso ? 'border-cyan-400 dark:border-cyan-500/50 bg-cyan-50/60 dark:bg-slate-900/90' : 'border-slate-200 dark:border-white/10 bg-white/80 dark:bg-slate-900/80'}`}>
+                        {edu.enCurso && (
+                            <span class="absolute top-0 right-0 rounded-bl-xl rounded-tr-2xl bg-gradient-to-r from-cyan-500 to-emerald-500 px-2.5 py-1 text-[9px] font-bold uppercase tracking-widest text-white">
+                                {lang === 'es' ? 'En Curso' : 'In Progress'}
+                            </span>
+                        )}
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1 pr-16">{edu.titulo}</h3>
+                        <p class="text-cyan-600 dark:text-cyan-400 font-semibold text-sm mb-1">{edu.institucion}</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-2 flex items-center gap-1">
+                            <svg class="h-3 w-3 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            {edu.lugar}
+                        </p>
+                        <span class="text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-white/5 px-2 py-1 rounded inline-block">
+                            {edu.enCurso ? (lang === 'es' ? 'Inicio:' : 'Started:') : (lang === 'es' ? 'Grado:' : 'Graduated:')} {edu.fecha}
+                        </span>
                     </div>
                 </div>
             ))}
