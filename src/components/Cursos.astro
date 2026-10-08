@@ -11,10 +11,10 @@ const categoriasCursosData = {
             icon: "🧗‍♂️",
             color: "from-blue-500 to-cyan-400",
             cursos: [
-                "Actualización de Coordinadores para Trabajo en Alturas (Resolución 4272 del 2021)",
-                "Coordinador de Trabajo Seguro en Alturas (Resolución 1409 del 2012)",
-                "Rescatista Vertical de Trabajo Seguro en Alturas (Resolución 4272 del 2021)",
-                "Administrativo para Jefes de Trabajo Seguro en Alturas (Resolución 4272 del 2021)"
+                { nombre: "Actualización de Coordinadores para Trabajo en Alturas (Resolución 4272 del 2021)", pdf: "/docs/anexos/Actualización de Coordinadores para Trabajo en Alturas.pdf" },
+                { nombre: "Coordinador de Trabajo Seguro en Alturas (Resolución 1409 del 2012)", pdf: "/docs/anexos/COORDINADOR DE TRABAJO SEGURO EN ALTURAS.pdf" },
+                { nombre: "Rescatista Vertical de Trabajo Seguro en Alturas (Resolución 4272 del 2021)", pdf: "/docs/anexos/Curso Teórico Practico Rescate Vertical.pdf" },
+                { nombre: "Administrativo para Jefes de Trabajo Seguro en Alturas (Resolución 4272 del 2021)", pdf: "/docs/anexos/sena/ADMINISTRATIVO PARA JEFES DE AREA TRABAJO SEGURO EN ALTURAS.pdf" }
             ]
         },
         {
@@ -22,12 +22,12 @@ const categoriasCursosData = {
             icon: "🚑",
             color: "from-rose-500 to-red-400",
             cursos: [
-                "Seguridad en Espacios Confinados (Resolución 0491 del 2020)",
-                "Primeros Auxilios Básicos (ARL Positiva Educa)",
-                "Primeros Auxilios Psicológicos (ARL Positiva Educa)",
-                "Curso de Primeros Auxilios Avanzados (Cruz Roja Seccional Atlántico)",
-                "Acciones Básicas para la Atención de una Persona con Afectación de la Salud SENA (Virtual)",
-                "Brigadista, Gestión Empresarial y de las Personas (ARL Positiva Educa)"
+                { nombre: "Seguridad en Espacios Confinados (Resolución 0491 del 2020)", pdf: "/docs/anexos/CURSO ESPACIOS CONFINADOS.pdf" },
+                { nombre: "Primeros Auxilios Básicos (ARL Positiva Educa)", pdf: "/docs/anexos/CERTIFICADO_PRIMEROS_AUXILIOS_BASICOS.pdf" },
+                { nombre: "Primeros Auxilios Psicológicos (ARL Positiva Educa)", pdf: "/docs/anexos/PRIMEROS_AUXILIOS_PSICOLOGICOS.pdf" },
+                { nombre: "Curso de Primeros Auxilios Avanzados (Cruz Roja Seccional Atlántico)", pdf: "/docs/anexos/Certificado Primeros Auxilios.pdf" },
+                { nombre: "Acciones Básicas para la Atención de una Persona con Afectación de la Salud SENA (Virtual)" },
+                { nombre: "Brigadista, Gestión Empresarial y de las Personas (ARL Positiva Educa)" }
             ]
         },
         {
@@ -35,14 +35,14 @@ const categoriasCursosData = {
             icon: "🛡️",
             color: "from-emerald-500 to-teal-400",
             cursos: [
-                "COPASST – Comité Paritario de SST (ARL Positiva Educa)",
-                "Sistema de Gestión de Seguridad y Salud en el Trabajo SENA (Virtual) 50 horas",
-                "Implementación del Sistema de Gestión de Seguridad y Salud en el Trabajo SENA 50 horas",
-                "Básico de Salud Ocupacional SENA 40 horas",
-                "Principios para la Identificación de Peligros y Valoración de Riesgos en Labores Mineras Bajo Tierra SENA 40 horas",
-                "Desarrollo de Acciones Encaminadas a la Bioseguridad (SENA 40 horas)",
-                "Sistema de Seguridad Social Integral en Colombia (SENA 40 horas)",
-                "Descripción de Peligros Según el Sistema Globalmente Armonizado (SENA 40 horas)"
+                { nombre: "COPASST – Comité Paritario de SST (ARL Positiva Educa)", pdf: "/docs/anexos/COPASST - Cómité paritario de Seguridad y Salud en el Trabajo.pdf" },
+                { nombre: "Sistema de Gestión de Seguridad y Salud en el Trabajo SENA (Virtual) 50 horas", pdf: "/docs/anexos/50HORAS_CERTIFICADO CURSO 50 HORAS.pdf" },
+                { nombre: "Implementación del Sistema de Gestión de Seguridad y Salud en el Trabajo SENA 50 horas", pdf: "/docs/anexos/sena/SISTEMA DE GESTION DE LA SEGURIDAD Y SALUD EN EL TRABAJO SG-SST - SENA.pdf" },
+                { nombre: "Básico de Salud Ocupacional SENA 40 horas" },
+                { nombre: "Principios para la Identificación de Peligros y Valoración de Riesgos en Labores Mineras Bajo Tierra SENA 40 horas", pdf: "/docs/anexos/sena/PRINCIPIOS PARA LA IDENTIFICACION DE PELIGROS Y VALORACION DE RIESGOS EN LABORES MINERAS BAJO TIERRA.pdf" },
+                { nombre: "Desarrollo de Acciones Encaminadas a la Bioseguridad (SENA 40 horas)", pdf: "/docs/anexos/sena/DESARROLLO DE ACCIONES ENCAMINADAS A LA BIOSEGURIDAD.pdf" },
+                { nombre: "Sistema de Seguridad Social Integral en Colombia (SENA 40 horas)", pdf: "/docs/anexos/sena/SISTEMA DE SEGURIDAD SOCIAL INTEGRAL EN COLOMBIA.pdf" },
+                { nombre: "Descripción de Peligros Según el Sistema Globalmente Armonizado (SENA 40 horas)", pdf: "/docs/anexos/sena/DESCRIPCION DE PELIGROS SEGUN SISTEMA GLOBALMENTE ARMONIZADO.pdf" }
             ]
         },
         {
@@ -50,9 +50,9 @@ const categoriasCursosData = {
             icon: "✅",
             color: "from-indigo-500 to-blue-400",
             cursos: [
-                "Desarrollo de Auditorías Internas a Sistemas de Gestión (SENA 50 horas)",
-                "Documentación de un Sistema de Gestión de la Calidad ISO 9001 del 2015 (SENA 50 horas)",
-                "Auditoría Interna de un Sistema de Gestión de la Calidad ISO 9001 del 2015 (SENA 50 horas)"
+                { nombre: "Desarrollo de Auditorías Internas a Sistemas de Gestión (SENA 50 horas)", pdf: "/docs/anexos/sena/DESARROLLO DE AUDITORIAS INTERNAS A SISTEMAS DE GESTION.pdf" },
+                { nombre: "Documentación de un Sistema de Gestión de la Calidad ISO 9001 del 2015 (SENA 50 horas)" },
+                { nombre: "Auditoría Interna de un Sistema de Gestión de la Calidad ISO 9001 del 2015 (SENA 50 horas)", pdf: "/docs/anexos/sena/AUDITORIA INTERNA DE CALIDAD - NTC ISO 9001.pdf" }
             ]
         },
         {
@@ -60,8 +60,8 @@ const categoriasCursosData = {
             icon: "🌿",
             color: "from-green-500 to-emerald-400",
             cursos: [
-                "Supervisión y Gestión de Residuos Peligrosos (SENA 40 horas)",
-                "Operación de Sistemas de Potabilización de Agua (SENA 40 horas)"
+                { nombre: "Supervisión y Gestión de Residuos Peligrosos (SENA 40 horas)", pdf: "/docs/anexos/sena/SUPERVISION Y GESTION DE RESIDUOS PELIGROSOS.pdf" },
+                { nombre: "Operación de Sistemas de Potabilización de Agua (SENA 40 horas)", pdf: "/docs/anexos/sena/OPERACION DE SISTEMAS DE POTABILIZACION DE AGUA.pdf" }
             ]
         },
         {
@@ -69,8 +69,8 @@ const categoriasCursosData = {
             icon: "👨‍🏫",
             color: "from-amber-500 to-orange-400",
             cursos: [
-                "Fundamentación de la Formación Profesional Integral con Base a las Competencias (SENA 60 horas)",
-                "Formación en Ambientes Virtuales de Aprendizaje (SENA 40 horas)"
+                { nombre: "Fundamentación de la Formación Profesional Integral con Base a las Competencias (SENA 60 horas)" },
+                { nombre: "Formación en Ambientes Virtuales de Aprendizaje (SENA 40 horas)" }
             ]
         }
     ],
@@ -80,10 +80,10 @@ const categoriasCursosData = {
             icon: "🧗‍♂️",
             color: "from-blue-500 to-cyan-400",
             cursos: [
-                "Coordinator Update for Work at Heights (Resolution 4272 of 2021)",
-                "Safe Work at Heights Coordinator (Resolution 1409 of 2012)",
-                "Vertical Rescuer for Safe Work at Heights (Resolution 4272 of 2021)",
-                "Administrative for Safe Work at Heights Managers (Resolution 4272 of 2021)"
+                { nombre: "Coordinator Update for Work at Heights (Resolution 4272 of 2021)", pdf: "/docs/anexos/Actualización de Coordinadores para Trabajo en Alturas.pdf" },
+                { nombre: "Safe Work at Heights Coordinator (Resolution 1409 of 2012)", pdf: "/docs/anexos/COORDINADOR DE TRABAJO SEGURO EN ALTURAS.pdf" },
+                { nombre: "Vertical Rescuer for Safe Work at Heights (Resolution 4272 of 2021)", pdf: "/docs/anexos/Curso Teórico Practico Rescate Vertical.pdf" },
+                { nombre: "Administrative for Safe Work at Heights Managers (Resolution 4272 of 2021)", pdf: "/docs/anexos/sena/ADMINISTRATIVO PARA JEFES DE AREA TRABAJO SEGURO EN ALTURAS.pdf" }
             ]
         },
         {
@@ -91,12 +91,12 @@ const categoriasCursosData = {
             icon: "🚑",
             color: "from-rose-500 to-red-400",
             cursos: [
-                "Safety in Confined Spaces (Resolution 0491 of 2020)",
-                "Basic First Aid (ARL Positiva Educa)",
-                "Psychological First Aid (ARL Positiva Educa)",
-                "Advanced First Aid Course (Red Cross Atlántico Section)",
-                "Basic Actions for the Care of a Person with Health Conditions SENA (Virtual)",
-                "Brigadier, Business and People Management (ARL Positiva Educa)"
+                { nombre: "Safety in Confined Spaces (Resolution 0491 of 2020)", pdf: "/docs/anexos/CURSO ESPACIOS CONFINADOS.pdf" },
+                { nombre: "Basic First Aid (ARL Positiva Educa)", pdf: "/docs/anexos/CERTIFICADO_PRIMEROS_AUXILIOS_BASICOS.pdf" },
+                { nombre: "Psychological First Aid (ARL Positiva Educa)", pdf: "/docs/anexos/PRIMEROS_AUXILIOS_PSICOLOGICOS.pdf" },
+                { nombre: "Advanced First Aid Course (Red Cross Atlántico Section)", pdf: "/docs/anexos/Certificado Primeros Auxilios.pdf" },
+                { nombre: "Basic Actions for the Care of a Person with Health Conditions SENA (Virtual)" },
+                { nombre: "Brigadier, Business and People Management (ARL Positiva Educa)" }
             ]
         },
         {
@@ -104,14 +104,14 @@ const categoriasCursosData = {
             icon: "🛡️",
             color: "from-emerald-500 to-teal-400",
             cursos: [
-                "COPASST – Joint OHS Committee (ARL Positiva Educa)",
-                "Occupational Health and Safety Management System SENA (Virtual) 50 hours",
-                "Implementation of the Occupational Health and Safety Management System SENA 50 hours",
-                "Basic Occupational Health SENA 40 hours",
-                "Principles for Hazard Identification and Risk Assessment in Underground Mining Operations SENA 40 hours",
-                "Development of Actions Aimed at Biosafety (SENA 40 hours)",
-                "Comprehensive Social Security System in Colombia (SENA 40 hours)",
-                "Description of Hazards According to the Globally Harmonized System (SENA 40 hours)"
+                { nombre: "COPASST – Joint OHS Committee (ARL Positiva Educa)", pdf: "/docs/anexos/COPASST - Cómité paritario de Seguridad y Salud en el Trabajo.pdf" },
+                { nombre: "Occupational Health and Safety Management System SENA (Virtual) 50 hours", pdf: "/docs/anexos/50HORAS_CERTIFICADO CURSO 50 HORAS.pdf" },
+                { nombre: "Implementation of the Occupational Health and Safety Management System SENA 50 hours", pdf: "/docs/anexos/sena/SISTEMA DE GESTION DE LA SEGURIDAD Y SALUD EN EL TRABAJO SG-SST - SENA.pdf" },
+                { nombre: "Basic Occupational Health SENA 40 hours" },
+                { nombre: "Principles for Hazard Identification and Risk Assessment in Underground Mining Operations SENA 40 hours", pdf: "/docs/anexos/sena/PRINCIPIOS PARA LA IDENTIFICACION DE PELIGROS Y VALORACION DE RIESGOS EN LABORES MINERAS BAJO TIERRA.pdf" },
+                { nombre: "Development of Actions Aimed at Biosafety (SENA 40 hours)", pdf: "/docs/anexos/sena/DESARROLLO DE ACCIONES ENCAMINADAS A LA BIOSEGURIDAD.pdf" },
+                { nombre: "Comprehensive Social Security System in Colombia (SENA 40 hours)", pdf: "/docs/anexos/sena/SISTEMA DE SEGURIDAD SOCIAL INTEGRAL EN COLOMBIA.pdf" },
+                { nombre: "Description of Hazards According to the Globally Harmonized System (SENA 40 hours)", pdf: "/docs/anexos/sena/DESCRIPCION DE PELIGROS SEGUN SISTEMA GLOBALMENTE ARMONIZADO.pdf" }
             ]
         },
         {
@@ -119,9 +119,9 @@ const categoriasCursosData = {
             icon: "✅",
             color: "from-indigo-500 to-blue-400",
             cursos: [
-                "Development of Internal Audits for Management Systems (SENA 50 hours)",
-                "Documentation of a Quality Management System ISO 9001 of 2015 (SENA 50 hours)",
-                "Internal Audit of a Quality Management System ISO 9001 of 2015 (SENA 50 hours)"
+                { nombre: "Development of Internal Audits for Management Systems (SENA 50 hours)", pdf: "/docs/anexos/sena/DESARROLLO DE AUDITORIAS INTERNAS A SISTEMAS DE GESTION.pdf" },
+                { nombre: "Documentation of a Quality Management System ISO 9001 of 2015 (SENA 50 hours)" },
+                { nombre: "Internal Audit of a Quality Management System ISO 9001 of 2015 (SENA 50 hours)", pdf: "/docs/anexos/sena/AUDITORIA INTERNA DE CALIDAD - NTC ISO 9001.pdf" }
             ]
         },
         {
@@ -129,8 +129,8 @@ const categoriasCursosData = {
             icon: "🌿",
             color: "from-green-500 to-emerald-400",
             cursos: [
-                "Supervision and Management of Hazardous Waste (SENA 40 hours)",
-                "Water Purification Systems Operation (SENA 40 hours)"
+                { nombre: "Supervision and Management of Hazardous Waste (SENA 40 hours)", pdf: "/docs/anexos/sena/SUPERVISION Y GESTION DE RESIDUOS PELIGROSOS.pdf" },
+                { nombre: "Water Purification Systems Operation (SENA 40 hours)", pdf: "/docs/anexos/sena/OPERACION DE SISTEMAS DE POTABILIZACION DE AGUA.pdf" }
             ]
         },
         {
@@ -138,8 +138,8 @@ const categoriasCursosData = {
             icon: "👨‍🏫",
             color: "from-amber-500 to-orange-400",
             cursos: [
-                "Foundation of Comprehensive Vocational Training Based on Competencies (SENA 60 hours)",
-                "Training in Virtual Learning Environments (SENA 40 hours)"
+                { nombre: "Foundation of Comprehensive Vocational Training Based on Competencies (SENA 60 hours)" },
+                { nombre: "Training in Virtual Learning Environments (SENA 40 hours)" }
             ]
         }
     ]
@@ -186,7 +186,14 @@ const categoriasCursos = categoriasCursosData[lang] || categoriasCursosData.es;
                                 {categoria.cursos.map(curso => (
                                     <li class="flex items-start gap-2 text-sm text-slate-600 dark:text-slate-300">
                                         <span class="text-slate-400 dark:text-slate-500 mt-1 flex-shrink-0 text-[10px]">▹</span>
-                                        <span class="leading-relaxed">{curso}</span>
+                                        <span class="leading-relaxed flex-1">{curso.nombre}</span>
+                                        {curso.pdf && (
+                                            <a href={curso.pdf} target="_blank" rel="noopener noreferrer" class="text-cyan-500 hover:text-cyan-600 dark:text-cyan-400 dark:hover:text-cyan-300 transition-colors flex-shrink-0 mt-0.5" title={lang === 'es' ? 'Descargar certificado' : 'Download certificate'}>
+                                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                                                </svg>
+                                            </a>
+                                        )}
                                     </li>
                                 ))}
                             </ul>

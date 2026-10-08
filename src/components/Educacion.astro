@@ -34,7 +34,8 @@ const educacionData = {
             lugar: "Barranquilla – Atlántico",
             icon: "📜",
             color: "from-amber-500 to-amber-400",
-            enCurso: false
+            enCurso: false,
+            pdf: "/docs/anexos/LICENCIA DE TECNOLOGO DE SISTEMAS INTEGRADOS DE GESTION.pdf"
         },
         {
             titulo: "Técnico Laboral en Seguridad Ocupacional",
@@ -54,7 +55,8 @@ const educacionData = {
             lugar: "Bogotá – Colombia",
             icon: "🎖️",
             color: "from-violet-500 to-violet-400",
-            enCurso: false
+            enCurso: false,
+            pdf: "/docs/anexos/DIPLOMADO DOCENCIA UNIVERSITARIA.pdf"
         }
     ],
     en: [
@@ -86,7 +88,8 @@ const educacionData = {
             lugar: "Barranquilla – Atlántico",
             icon: "📜",
             color: "from-amber-500 to-amber-400",
-            enCurso: false
+            enCurso: false,
+            pdf: "/docs/anexos/LICENCIA DE TECNOLOGO DE SISTEMAS INTEGRADOS DE GESTION.pdf"
         },
         {
             titulo: "Labor Technician in Occupational Safety",
@@ -106,7 +109,8 @@ const educacionData = {
             lugar: "Bogotá – Colombia",
             icon: "🎖️",
             color: "from-violet-500 to-violet-400",
-            enCurso: false
+            enCurso: false,
+            pdf: "/docs/anexos/DIPLOMADO DOCENCIA UNIVERSITARIA.pdf"
         }
     ]
 };
@@ -163,7 +167,16 @@ const educacion = educacionData[lang] || educacionData.es;
                                     {edu.icon}
                                 </span>
                                 
-                                <h3 class="font-bold text-slate-900 dark:text-white text-lg leading-snug mb-2 flex-1">{edu.titulo}</h3>
+                                <div class="flex items-start gap-2 mb-2">
+                                    <h3 class="font-bold text-slate-900 dark:text-white text-lg leading-snug flex-1">{edu.titulo}</h3>
+                                    {edu.pdf && (
+                                        <a href={edu.pdf} target="_blank" rel="noopener noreferrer" class="text-cyan-500 hover:text-cyan-600 dark:text-cyan-400 dark:hover:text-cyan-300 transition-colors flex-shrink-0 mt-1 bg-cyan-50 dark:bg-cyan-900/30 p-1.5 rounded-md" title={lang === 'es' ? 'Descargar certificado' : 'Download certificate'}>
+                                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                                            </svg>
+                                        </a>
+                                    )}
+                                </div>
                                 
                                 <div class="mt-auto pt-4 border-t border-slate-100 dark:border-white/5 space-y-1.5">
                                     <p class="text-slate-600 dark:text-slate-300 font-medium text-sm">{edu.institucion}</p>
@@ -204,7 +217,16 @@ const educacion = educacionData[lang] || educacionData.es;
                                 {lang === 'es' ? 'En Curso' : 'In Progress'}
                             </span>
                         )}
-                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-1 pr-16">{edu.titulo}</h3>
+                        <div class="flex items-start gap-2 mb-1 pr-16">
+                            <h3 class="text-lg font-bold text-slate-900 dark:text-white flex-1">{edu.titulo}</h3>
+                            {edu.pdf && (
+                                <a href={edu.pdf} target="_blank" rel="noopener noreferrer" class="text-cyan-500 hover:text-cyan-600 dark:text-cyan-400 dark:hover:text-cyan-300 transition-colors flex-shrink-0 mt-1 bg-cyan-50 dark:bg-cyan-900/30 p-1.5 rounded-md" title={lang === 'es' ? 'Descargar certificado' : 'Download certificate'}>
+                                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                                    </svg>
+                                </a>
+                            )}
+                        </div>
                         <p class="text-cyan-600 dark:text-cyan-400 font-semibold text-sm mb-1">{edu.institucion}</p>
                         <p class="text-xs text-slate-500 dark:text-slate-400 mb-2 flex items-center gap-1">
                             <svg class="h-3 w-3 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
